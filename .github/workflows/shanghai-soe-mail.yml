@@ -1,0 +1,80 @@
+name: Shanghai SOE Radar Mail
+run-name: Shanghai SOE mail ${{ inputs.date }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Shanghai business date (YYYY-MM-DD)
+        required: true
+        type: string
+      digest:
+        description: Markdown digest containing public recruiting information
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: shanghai-soe-mail-${{ inputs.date }}
+  cancel-in-progress: false
+
+jobs:
+  deliver:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate dated digest and check delivery history
+        id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/workflows/shanghai-soe-mail.yml/runs?event=workflow_dispatch&per_page=100" > "$RUNNER_TEMP/shanghai-mail-runs.json"
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from pathlib import Path
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          date = event["inputs"]["date"]
+          report = event["inputs"]["digest"]
+          if dt.date.fromisoformat(date).isoformat() != date or not report.strip():
+              raise SystemExit("Invalid daily digest")
+          if not report.startswith(f"# 上海国企科技雷达 · {date}\n"):
+              raise SystemExit("Digest header and date do not match")
+          temp = Path(os.environ["RUNNER_TEMP"])
+          history = json.loads((temp / "shanghai-mail-runs.json").read_text())["workflow_runs"]
+          already_sent = any(
+              row["id"] != int(os.environ["GITHUB_RUN_ID"])
+              and row["display_title"] == f"Shanghai SOE mail {date}"
+              and row["conclusion"] == "success" for row in history
+          )
+          if not already_sent:
+              (temp / "shanghai-soe-digest.md").write_text(report, encoding="utf-8")
+          with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as output:
+              print(f"already_sent={'true' if already_sent else 'false'}", file=output)
+              print(f"date={date}", file=output)
+          PY
+      - name: Send Shanghai digest through QQ
+        if: steps.prepare.outputs.already_sent != 'true'
+        env:
+          QQ_MAIL_USERNAME: ${{ secrets.QQ_MAIL_USERNAME }}
+          QQ_MAIL_PASSWORD: ${{ secrets.QQ_MAIL_PASSWORD }}
+          QQ_MAIL_TO: ${{ secrets.SHANGHAI_QQ_MAIL_TO }}
+          DIGEST_DATE: ${{ steps.prepare.outputs.date }}
+        run: |
+          if [[ -z "$QQ_MAIL_USERNAME" || -z "$QQ_MAIL_PASSWORD" || -z "$QQ_MAIL_TO" ]]; then
+            echo "Shanghai digest mail secrets are incomplete" >&2
+            exit 1
+          fi
+          python send_email.py "$RUNNER_TEMP/shanghai-soe-digest.md" "上海国企科技雷达 · $DIGEST_DATE"
