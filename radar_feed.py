@@ -5,8 +5,9 @@ import datetime as dt
 import hashlib
 import json
 import re
+from collections.abc import Iterable
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -31,6 +32,7 @@ class Occurrence:
     summary: str = ''
     published: str | None = None
     identity: str = ''
+    topic_path: tuple[str, str] | None = None
 
 
 @dataclass
@@ -43,6 +45,8 @@ class Event:
     published: str | None
     first_seen: str
     last_seen: str
+    topic_paths: list[tuple[str, str]] = field(default_factory=list)
+    observed_on: list[str] = field(default_factory=list)
 
     @property
     def date(self) -> str:
@@ -71,10 +75,21 @@ def information_date(value: str) -> str | None:
     return None
 
 
-def read_occurrences(path: Path, day: str, kind: str) -> list[Occurrence]:
+def topic_path(labels: list) -> tuple[str, str] | None:
+    if len(labels) != 2 or not all(isinstance(label, str) for label in labels):
+        return None
+    parent, child = (clean(label, 36) for label in labels)
+    if parent and child and parent.casefold() != child.casefold() and not any(
+        char in parent + child for char in '/<>[]`'
+    ):
+        return parent, child
+    return None
+
+
+def parse_occurrences(markdown: str, day: str, kind: str) -> list[Occurrence]:
     occurrences: list[Occurrence] = []
     item: Occurrence | None = None
-    for raw in path.read_text(encoding='utf-8').splitlines():
+    for raw in markdown.splitlines():
         line = raw.strip()
         heading = HEADING.match(line)
         numbered = NUMBERED_LINK.match(line)
@@ -101,23 +116,33 @@ def read_occurrences(path: Path, day: str, kind: str) -> list[Occurrence]:
             item.published = information_date(value) or item.published
         elif label in ('判断', 'ai 判断', '信息', '摘要', 'why', 'summary'):
             item.summary = clean(value, 260)
+        elif label == '图谱主题' and kind == 'daily':
+            item.topic_path = topic_path(value.split(' / '))
     return occurrences
 
 
-def collect_events(root: Path, as_of: dt.date) -> list[Event]:
-    by_url: dict[str, list[Occurrence]] = defaultdict(list)
+def iter_report_occurrences(root: Path, as_of: dt.date) -> Iterable[Occurrence]:
     for directory, kind in REPORTS.items():
         for path in sorted((root / directory).glob('*.md')):
             valid_day = DATE_NAME.fullmatch(path.name)
             day = parse_date(valid_day[1]) if valid_day else None
-            if day is None or day > as_of:
+            if day is None or day > as_of or path.is_symlink():
                 continue
-            for item in read_occurrences(path, day.isoformat(), kind):
-                key = normalized_news_url(item.url)
-                if not key or key.startswith('https://github.com/chromiii/ai-agent-radar/'):
-                    continue
-                item.identity = key
-                by_url[key].append(item)
+            yield from parse_occurrences(path.read_text(encoding='utf-8'), day.isoformat(), kind)
+
+
+def collect_events(root: Path, as_of: dt.date) -> list[Event]:
+    return merge_occurrences(iter_report_occurrences(root, as_of))
+
+
+def merge_occurrences(occurrences: Iterable[Occurrence]) -> list[Event]:
+    by_url: dict[str, list[Occurrence]] = defaultdict(list)
+    for item in occurrences:
+        key = normalized_news_url(item.url)
+        if not key or key.startswith('https://github.com/chromiii/ai-agent-radar/'):
+            continue
+        item.identity = key
+        by_url[key].append(item)
 
     groups: dict[str, list[Occurrence]] = defaultdict(list)
     for key, rows in by_url.items():
@@ -147,6 +172,8 @@ def collect_events(root: Path, as_of: dt.date) -> list[Event]:
             urls=[item.url for item in evidence], kinds=sorted({item.kind for item in rows}),
             published=min(dates, default=None),
             first_seen=first.seen, last_seen=max(item.seen for item in rows),
+            topic_paths=sorted({item.topic_path for item in rows if item.topic_path}),
+            observed_on=sorted({item.seen for item in rows}),
         ))
     return sorted(events, key=lambda row: (row.date, row.first_seen, row.id), reverse=True)
 

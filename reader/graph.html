@@ -55,6 +55,13 @@
     .archive { max-width: 800px; }
     .filters { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 4px 0 12px; }
     .filters label { color: var(--muted); font-size: .86rem; }
+    #database .filters label { display: grid; gap: 4px; }
+    #database .filters { align-items: end; margin-bottom: 14px; }
+    #database-query { width: min(230px, 66vw); }
+    #database input, #database select { min-height: 36px; padding: 4px 7px; }
+    #database-source, #database-topic { max-width: 220px; }
+    .database-pagination { display: flex; gap: 8px; margin-top: 12px; }
+    .node[data-daily] { border-inline-start: 3px solid #27735d; }
     #storage-error { padding: 8px; background: #f9eeda; color: #663c09; }
     @media (max-width: 810px) {
       main { padding: 24px 14px 38px; }
@@ -74,6 +81,7 @@
       <button type="button" data-mode="graph" aria-pressed="true">主题图谱</button>
       <button type="button" data-mode="all" aria-pressed="false">全部内容</button>
       <button type="button" data-mode="saved" aria-pressed="false">收藏</button>
+      <button type="button" data-mode="database" aria-pressed="false" hidden>资料库</button>
     </nav>
     <p id="storage-error" class="status" role="status" hidden>浏览器无法保存阅读状态。收藏和已读仅在本次打开时有效。</p>
     <section id="topic-graph" aria-label="主题图谱">
@@ -90,6 +98,24 @@
           <h2 id="evidence-heading">关联内容</h2><div id="evidence" class="cards"></div>
         </section>
       </div>
+    </section>
+    <section id="database" aria-label="Radar 资料库" hidden>
+      <form id="database-filters" class="filters" aria-label="查询资料库">
+        <label>关键词 <input id="database-query" type="search" maxlength="120" placeholder="搜索标题、摘要或小词条"></label>
+        <label>主题 <select id="database-topic"><option value="">全部主题</option></select></label>
+        <label>来源 <select id="database-source"><option value="">全部来源</option></select></label>
+        <label>收录起始日 <input id="database-from" type="date"></label>
+        <label>收录截止日 <input id="database-to" type="date"></label>
+        <button type="submit">查询</button>
+        <button type="reset">清除筛选</button>
+      </form>
+      <p class="meta"><a href="radar.sqlite3" download="radar.sqlite3">下载 SQLite</a></p>
+      <p id="database-status" class="status" role="status"></p>
+      <div id="database-results" class="cards"></div>
+      <nav id="database-pages" class="database-pagination" aria-label="查询结果分页" hidden>
+        <button id="database-prev" type="button">上一页</button>
+        <button id="database-next" type="button">下一页</button>
+      </nav>
     </section>
     <section id="archive" class="archive" aria-label="内容列表" hidden>
       <div class="filters" aria-label="筛选条目">

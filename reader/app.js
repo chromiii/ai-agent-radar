@@ -1,7 +1,7 @@
 'use strict';
 
 const byId = (id) => document.getElementById(id);
-const { asOf, events, graph } = JSON.parse(byId('feed-data').textContent);
+const { asOf, events, graph, database } = JSON.parse(byId('feed-data').textContent);
 const storageKey = 'ai-agent-radar-reader-v1';
 const stored = loadState();
 const saved = new Map(Object.entries(stored.saved ?? {}));
@@ -138,9 +138,10 @@ function renderGraph() {
     status.textContent = '这份快照暂无可用的主题图谱。日报资料仍可在「全部内容」浏览。';
     return;
   }
-  status.textContent = graph.method === 'ai'
-    ? `AI 发现于 ${graph.generated_at} · 每周更新`
-    : `用 ${graph.generated_at} 的 AI 趋势与学习卡生成 · 每周更新`;
+  const dates = [];
+  if (graph.daily_at) dates.push(`日报图谱 ${graph.daily_at} · 随采集更新`);
+  if (graph.generated_at) dates.push(`周趋势 ${graph.generated_at}`);
+  status.textContent = dates.join(' · ');
   const theme = graph.topics[themeIndex];
   const child = theme.children[childIndex];
   const themeButtons = graph.topics.map((row, index) => buttonFor(
@@ -156,6 +157,9 @@ function renderGraph() {
       render();
     },
   ));
+  themeButtons.forEach((button, index) => {
+    if (graph.topics[index].daily) button.dataset.daily = '';
+  });
   for (const button of [...themeButtons, ...childButtons]) button.classList.add('node');
   byId('themes').replaceChildren(...themeButtons);
   byId('subtopics').replaceChildren(...childButtons);
@@ -181,25 +185,38 @@ function renderArchive() {
 function render() {
   const active = document.activeElement.id;
   byId('topic-graph').hidden = mode !== 'graph';
-  byId('archive').hidden = mode === 'graph';
+  byId('archive').hidden = mode !== 'all' && mode !== 'saved';
+  byId('database').hidden = mode !== 'database';
   if (mode === 'graph') renderGraph();
+  else if (mode === 'database') showDatabase();
   else renderArchive();
   if (active) (byId(active) ?? byId('results-status')).focus();
 }
 
 byId('snapshot').textContent = `内容快照 ${asOf}`;
-for (const button of document.querySelectorAll('[data-mode]')) {
+const tabs = [...document.querySelectorAll('[data-mode]')];
+tabs.find((tab) => tab.dataset.mode === 'database').hidden = !database;
+
+function selectMode(view) {
+  mode = view;
+  for (const tab of tabs) tab.setAttribute('aria-pressed', tab.dataset.mode === view);
+  if (mode === 'saved') {
+    period.value = '0';
+    onlyUnread.checked = false;
+  }
+  render();
+}
+
+for (const button of tabs) {
   button.addEventListener('click', () => {
-    mode = button.dataset.mode;
-    for (const tab of document.querySelectorAll('[data-mode]')) tab.setAttribute('aria-pressed', tab === button);
-    if (mode === 'saved') {
-      period.value = '0';
-      onlyUnread.checked = false;
-    }
-    render();
+    if (database && button.dataset.mode === 'database') history.replaceState(null, '', '#database');
+    else if (location.hash === '#database') history.replaceState(null, '', location.pathname + location.search);
+    selectMode(button.dataset.mode);
   });
 }
 period.addEventListener('change', render);
 onlyUnread.addEventListener('change', render);
 new ResizeObserver(drawEdges).observe(board);
-render();
+// Wait for the database script appended by the hosted build before deep-linking.
+if (database && location.hash === '#database') queueMicrotask(() => selectMode('database'));
+else render();

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Daily fallback at 07:17 China Standard Time; collection also triggers an immediate build.
+    - cron: '17 23 * * *'
   workflow_run:
     workflows: [AI Agent Radar, AI Company Radar, Agent Weekly Trend Radar]
     types: [completed]
@@ -29,6 +32,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -36,7 +40,14 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: pip install -r requirements.txt
       - name: Build Radar reader
-        run: python radar_reader.py --output _site/index.html
+        run: python radar_reader.py --output _site/index.html --database
+      - name: Bundle SQLite for browser queries
+        run: |
+          npm pack sql.js@1.15.2 --ignore-scripts --quiet
+          mkdir -p _site/assets
+          tar -xf sql.js-1.15.2.tgz -C _site/assets --strip-components=2 \
+            package/dist/sql-wasm-browser.js package/dist/sql-wasm-browser.wasm
+          tar -xOf sql.js-1.15.2.tgz package/LICENSE > _site/assets/sql.js.LICENSE
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
