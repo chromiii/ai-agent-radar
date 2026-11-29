@@ -7,6 +7,15 @@ import pytest
 
 import archive_retention as ar
 import email_render as er
+
+
+def test_shanghai_edition_uses_recruiting_header_and_source_links():
+    report = "# 上海国企科技雷达 · 2026-11-29\n\n## 补招\n\n- [查看岗位](https://example.org/job)"
+    rendered = er.render_html(report, "上海国企科技雷达", edition="shanghai")
+    assert "上海国企科技雷达" in rendered
+    assert "https://example.org/job" in rendered
+    assert "Breaking Desk" not in rendered
+    assert "你的每周 AI Agent 情报" in er.render_html(report)
 import send_email
 
 

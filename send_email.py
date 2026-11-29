@@ -19,6 +19,7 @@ def main() -> None:
 
     report_path = Path(sys.argv[1])
     subject = sys.argv[2]
+    edition = "shanghai" if sys.argv[3:] == ["--shanghai-soe"] else "weekly"
     if not report_path.exists():
         raise SystemExit(f"Report not found: {report_path}")
 
@@ -42,7 +43,7 @@ def main() -> None:
     # Real HTML email with a readable, non-Markdown fallback. Gmail, QQ Mail,
     # Outlook and Apple Mail receive multipart/alternative, not raw MD text.
     message.set_content(render_text(body))
-    message.add_alternative(render_html(body, subject), subtype="html")
+    message.add_alternative(render_html(body, subject, edition=edition), subtype="html")
 
     with smtplib.SMTP_SSL(smtp_host, smtp_port, timeout=30) as smtp:
         smtp.login(username, password)
