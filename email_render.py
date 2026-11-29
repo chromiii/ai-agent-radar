@@ -52,10 +52,20 @@ def inline_markup(text: str) -> str:
     return "".join(out)
 
 
-def render_html(markdown: str, subject: str = "AI Agent Radar · 每周精选") -> str:
+def render_html(markdown: str, subject: str = "AI Agent Radar · 每周精选", *, edition: str = "weekly") -> str:
     if not isinstance(markdown, str) or len(markdown) > MAX_BODY:
         raise ValueError("Invalid or oversized newsletter")
     subject_escaped = html.escape(subject[:180])
+    shanghai = edition == "shanghai"
+    edition_label = "SHANGHAI SOE RADAR · DAILY" if shanghai else "AI AGENT RADAR · WEEKLY EDITION"
+    title = "上海国企科技雷达" if shanghai else "你的每周 AI Agent 情报"
+    subtitle = ("在招技术岗位 · 补录与补招 · 官方投递入口" if shanghai else
+                "重要进展 · 公司动态 · Breaking Desk · 本周 LangChain 学习任务")
+    intro = ("补招与临近截止岗位优先。待核实线索可打开原文查看。" if shanghai else
+             "一封邮件看完本周变化。每条消息可点开原始来源；Breaking 候选仍需人工确认。")
+    footer = ("岗位以发布单位的公告和投递页面为准。正文分别记录官网日期和线索发现时间。" if shanghai else
+              "此邮件由 AI Agent Radar 整理。Radar 收录日期不一定等于正式发布日期；\n"
+              "新闻摘要仅供筛选阅读，不代表已完成独立事实核验。")
     sections: list[str] = []
     current: list[str] = []
     list_type: str | None = None
@@ -135,19 +145,18 @@ def render_html(markdown: str, subject: str = "AI Agent Radar · 每周精选") 
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0"
 style="max-width:680px;background:#f8fafc;border-radius:20px;overflow:hidden">
 <tr><td style="background:#0f172a;padding:32px 28px 30px">
-<p style="color:#93c5fd;font-size:11px;letter-spacing:2px;font-weight:700;margin:0 0 14px">AI AGENT RADAR · WEEKLY EDITION</p>
-<h1 style="color:#ffffff;font-size:27px;line-height:1.35;margin:0 0 9px">你的每周 AI Agent 情报</h1>
-<p style="color:#cbd5e1;font-size:14px;line-height:1.65;margin:0">重要进展 · 公司动态 · Breaking Desk · 本周 LangChain 学习任务</p>
+<p style="color:#93c5fd;font-size:11px;letter-spacing:2px;font-weight:700;margin:0 0 14px">{edition_label}</p>
+<h1 style="color:#ffffff;font-size:27px;line-height:1.35;margin:0 0 9px">{title}</h1>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.65;margin:0">{subtitle}</p>
 </td></tr>
 <tr><td style="padding:22px 26px 14px">
 <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0">
-一封邮件看完本周变化。每条消息可点开原始来源；Breaking 候选仍需人工确认。</p>
+{intro}</p>
 </td></tr>
 {content}
 <tr><td style="padding:10px 30px 25px">
 <p style="color:#94a3b8;font-size:11px;line-height:1.7;margin:0">
-此邮件由 AI Agent Radar 整理。Radar 收录日期不一定等于正式发布日期；
-新闻摘要仅供筛选阅读，不代表已完成独立事实核验。</p>
+{footer}</p>
 </td></tr>
 </table>
 </td></tr></table></body></html>
