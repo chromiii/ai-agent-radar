@@ -47,6 +47,7 @@ class Event:
     last_seen: str
     topic_paths: list[tuple[str, str]] = field(default_factory=list)
     observed_on: list[str] = field(default_factory=list)
+    last_seen_by_kind: dict[str, str] = field(default_factory=dict)
 
     @property
     def date(self) -> str:
@@ -166,6 +167,9 @@ def merge_occurrences(occurrences: Iterable[Occurrence]) -> list[Event]:
         ))
         dates = [item.published for item in rows if item.published]
         first = min(rows, key=lambda item: (item.seen, item.identity))
+        last_seen_by_kind = {}
+        for item in sorted(rows, key=lambda row: row.seen):
+            last_seen_by_kind[item.kind] = item.seen
         events.append(Event(
             id=hashlib.sha256(first.identity.encode()).hexdigest()[:20], title=rows[0].title,
             summary=next((item.summary for item in rows if item.summary), ''),
@@ -174,6 +178,7 @@ def merge_occurrences(occurrences: Iterable[Occurrence]) -> list[Event]:
             first_seen=first.seen, last_seen=max(item.seen for item in rows),
             topic_paths=sorted({item.topic_path for item in rows if item.topic_path}),
             observed_on=sorted({item.seen for item in rows}),
+            last_seen_by_kind=last_seen_by_kind,
         ))
     return sorted(events, key=lambda row: (row.date, row.first_seen, row.id), reverse=True)
 

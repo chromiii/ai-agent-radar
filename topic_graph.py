@@ -23,9 +23,11 @@ MAX_SOURCES = 4
 def with_daily_graph(weekly: dict, events: list[Event]) -> dict:
     latest_by_kind = {}
     for event in events:
-        for kind in event.kinds:
-            latest_by_kind[kind] = max(latest_by_kind.get(kind, ''), event.last_seen)
-    fresh = [event for event in events if any(event.last_seen == latest_by_kind[kind] for kind in event.kinds)]
+        for kind, seen in event.last_seen_by_kind.items():
+            latest_by_kind[kind] = max(latest_by_kind.get(kind, ''), seen)
+    fresh = [event for event in events if any(
+        seen == latest_by_kind[kind] for kind, seen in event.last_seen_by_kind.items()
+    )]
     groups: dict[str, dict[str, list[Event]]] = defaultdict(lambda: defaultdict(list))
     for event in sorted(fresh, key=lambda row: not row.topic_paths):
         paths = event.topic_paths or [
@@ -233,6 +235,7 @@ def build_reader_graph(root: Path, day: dt.date, events: list[Event]) -> dict:
                 row['published'] = row['published'] or source.get('published')
                 row['date'] = row['published'] or row['first_seen']
                 row['summary'] = row['summary'] or source.get('summary', '')
+                row['observed_on'] = sorted(set(row['observed_on']) | {observed})
                 if source['url'] not in row['urls']:
                     row['urls'].append(source['url'])
             if content:

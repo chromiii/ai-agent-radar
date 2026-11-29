@@ -71,23 +71,23 @@ def archived_reports(root: Path, day: dt.date) -> Iterator[tuple[PurePosixPath, 
         'git', '-C', str(root), 'log', '--full-history', '--diff-filter=AM', '--format=commit %H',
         '--name-only', 'HEAD', '--', *REPORTS,
     ], encoding='utf-8')
-    revisions = {}
+    revisions = []
     commit = ''
     for line in log.splitlines():
         if line.startswith('commit '):
             commit = line[7:]
         elif line:
             name = PurePosixPath(line)
-            if report_date(name, day) and not (root / name).is_file():
-                revisions.setdefault(name, commit)
+            if report_date(name, day):
+                revisions.append((name, commit))
     if not revisions:
         return
-    specs = ''.join(f'{commit}:{name.as_posix()}\n' for name, commit in revisions.items())
+    specs = ''.join(f'{commit}:{name.as_posix()}\n' for name, commit in revisions)
     blobs = subprocess.check_output(
         ['git', '-C', str(root), 'cat-file', '--batch'], input=specs.encode('ascii'),
     )
     offset = 0
-    for name in revisions:
+    for name, _ in revisions:
         end = blobs.index(b'\n', offset)
         fields = blobs[offset:end].split()
         if len(fields) != 3 or fields[1] != b'blob':
@@ -117,6 +117,12 @@ def archive_events(root: Path, day: dt.date) -> list[Event]:
                 data = {key: value for key, value in record.items() if key != 'date'}
                 event = by_id.setdefault(record['id'], Event(**data))
                 event.urls = list(dict.fromkeys(event.urls + record['urls']))
+                event.kinds = sorted(set(event.kinds) | {'weekly'})
+                event.first_seen = min(event.first_seen, record['first_seen'])
+                event.last_seen = max(event.last_seen, record['last_seen'])
+                event.published = event.published or record['published']
+                event.summary = event.summary or record['summary']
+                event.observed_on = sorted(set(event.observed_on) | set(record['observed_on']))
                 path = (topic['label'], child['label'])
                 if path not in event.topic_paths:
                     event.topic_paths.append(path)

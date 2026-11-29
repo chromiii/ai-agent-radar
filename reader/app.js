@@ -81,23 +81,26 @@ function cardFor(row, location) {
     link.title = parsed.href;
     sources.append(link);
   }
-  const actions = element('div', '', 'actions');
-  actions.append(
-    buttonFor(saved.has(row.id) ? '已收藏' : '收藏', saved.has(row.id), `${location}-save-${row.id}`, () => {
-      if (saved.has(row.id)) saved.delete(row.id);
-      else saved.set(row.id, row);
-      saveState();
-      render();
-    }),
-    buttonFor(read.has(row.id) ? '标为未读' : '标为已读', null, `${location}-read-${row.id}`, () => {
-      if (read.has(row.id)) read.delete(row.id);
-      else read.add(row.id);
-      saveState();
-      render();
-    }),
-  );
   const footer = element('footer');
-  footer.append(sources, actions);
+  footer.append(sources);
+  if (location) {
+    const actions = element('div', '', 'actions');
+    actions.append(
+      buttonFor(saved.has(row.id) ? '已收藏' : '收藏', saved.has(row.id), `${location}-save-${row.id}`, () => {
+        if (saved.has(row.id)) saved.delete(row.id);
+        else saved.set(row.id, row);
+        saveState();
+        render();
+      }),
+      buttonFor(read.has(row.id) ? '标为未读' : '标为已读', null, `${location}-read-${row.id}`, () => {
+        if (read.has(row.id)) read.delete(row.id);
+        else read.add(row.id);
+        saveState();
+        render();
+      }),
+    );
+    footer.append(actions);
+  }
   card.append(footer);
   return card;
 }

@@ -107,7 +107,7 @@ function renderDatabase() {
   { ...params, $limit: pageSize, $offset: catalogPage * pageSize });
 
   byId('database-results').replaceChildren(...records.map((row) => {
-    const card = cardFor({ ...row, urls: JSON.parse(row.urls) }, 'database');
+    const card = cardFor({ ...row, urls: JSON.parse(row.urls) });
     const labels = JSON.parse(row.labels);
     if (labels.length) card.querySelector('h3').after(element('p', labels.join(' · '), 'meta'));
     return card;
