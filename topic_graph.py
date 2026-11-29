@@ -5,6 +5,7 @@ import datetime as dt
 import hashlib
 import json
 import re
+from collections import defaultdict
 from dataclasses import asdict
 from pathlib import Path
 from typing import Any
@@ -17,6 +18,31 @@ from research_search import clean, parse_date
 MAX_TOPICS = 6
 MAX_SUBTOPICS = 4
 MAX_SOURCES = 4
+
+
+def with_daily_graph(weekly: dict, events: list[Event]) -> dict:
+    latest_by_kind = {}
+    for event in events:
+        for kind, seen in event.last_seen_by_kind.items():
+            latest_by_kind[kind] = max(latest_by_kind.get(kind, ''), seen)
+    fresh = [event for event in events if any(
+        seen == latest_by_kind[kind] for kind, seen in event.last_seen_by_kind.items()
+    )]
+    groups: dict[str, dict[str, list[Event]]] = defaultdict(lambda: defaultdict(list))
+    for event in sorted(fresh, key=lambda row: not row.topic_paths):
+        paths = event.topic_paths or [
+            ('公司动态', '最新公司报道') if 'company' in event.kinds else ('研究与项目', '最新研究与项目'),
+        ]
+        for topic, subtopic in paths:
+            groups[topic][subtopic].append(event)
+    daily = [
+        {'label': topic, 'daily': True, 'children': [
+            {'label': subtopic, 'content': [dict(asdict(row), date=row.date) for row in content[:MAX_SOURCES]]}
+            for subtopic, content in list(children.items())[:MAX_SUBTOPICS]
+        ]}
+        for topic, children in groups.items()
+    ]
+    return {**weekly, 'daily_at': max(latest_by_kind.values(), default=None), 'topics': daily + weekly['topics']}
 
 
 def rows(value: Any) -> list:
@@ -209,6 +235,7 @@ def build_reader_graph(root: Path, day: dt.date, events: list[Event]) -> dict:
                 row['published'] = row['published'] or source.get('published')
                 row['date'] = row['published'] or row['first_seen']
                 row['summary'] = row['summary'] or source.get('summary', '')
+                row['observed_on'] = sorted(set(row['observed_on']) | {observed})
                 if source['url'] not in row['urls']:
                     row['urls'].append(source['url'])
             if content:

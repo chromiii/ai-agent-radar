@@ -295,6 +295,7 @@ JSON schema:
   "must_read": ["item_1", "item_3"],
   "scan": ["item_4"],
   "skip": ["item_7"],
+  "topics": {{"item_1": ["浏览器代理", "网页操作轨迹"]}},
   "notes": {{
     "item_1": "40字内中文理由",
     "item_3": "40字内中文理由"
@@ -306,6 +307,7 @@ Rules:
 - must_read max 5 ids.
 - scan max 8 ids.
 - skip max 10 ids.
+- topics: at most 6 must_read or scan IDs. Give each a short Chinese parent topic and a specific subtopic supported by the item. Reuse the same parent label for related items. Omit uncertain labels.
 - notes values must be Simplified Chinese, max 40 Chinese characters.
 - background must be Simplified Chinese, max 80 Chinese characters.
 - Every id must exactly match an input item id.
@@ -374,7 +376,20 @@ def validate_daily_classification(curated: dict[str, Any] | None, items: list[di
         background = ""
     if not must_read and not scan:
         return None
-    return {"must_read": must_read, "scan": scan, "skip": skip, "notes": notes, "background": background[:160]}
+    topics = {}
+    raw_topics = curated.get("topics")
+    if isinstance(raw_topics, dict):
+        from radar_feed import topic_path
+        for item_id in dict.fromkeys(must_read + scan):
+            labels = raw_topics.get(item_id)
+            if isinstance(labels, list) and (path := topic_path(labels)):
+                topics[item_id] = list(path)
+            if len(topics) == 6:
+                break
+    return {
+        "must_read": must_read, "scan": scan, "skip": skip, "notes": notes,
+        "background": background[:160], "topics": topics,
+    }
 
 
 def call_deepseek(day: dt.date, items: list[dict[str, Any]], config: dict[str, Any]) -> str | None:
@@ -689,6 +704,7 @@ def render_ai_daily_markdown(
 ) -> str:
     by_id = {item["id"]: item for item in items}
     notes = curated.get("notes", {})
+    topics = curated.get("topics", {})
     must_read = [by_id[item_id] for item_id in curated.get("must_read", []) if item_id in by_id]
     scan = [by_id[item_id] for item_id in curated.get("scan", []) if item_id in by_id]
     skip = [by_id[item_id] for item_id in curated.get("skip", []) if item_id in by_id]
@@ -709,6 +725,8 @@ def render_ai_daily_markdown(
     if must_read:
         for idx, item in enumerate(must_read, 1):
             lines.extend(render_index_item(idx, item, notes.get(item["id"])))
+            if labels := topics.get(item["id"]):
+                lines.append(f"   - 图谱主题：{' / '.join(labels)}")
             lines.append("")
     else:
         lines.append("暂无明确必看条目。")
@@ -718,6 +736,8 @@ def render_ai_daily_markdown(
     if scan:
         for item in scan:
             lines.extend(render_item_block(item, notes.get(item["id"])))
+            if labels := topics.get(item["id"]):
+                lines.append(f"- 图谱主题：{' / '.join(labels)}")
             lines.append("")
     else:
         lines.append("暂无。")

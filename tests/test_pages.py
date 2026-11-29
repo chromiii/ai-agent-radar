@@ -16,9 +16,12 @@ def test_pages_rebuilds_after_default_branch_radar_runs():
              for filename in ('daily.yml', 'company-radar.yml', 'weekly-trends.yml')}
     assert set(trigger['workflows']) == names
     assert trigger['types'] == ['completed'] and trigger['branches'] == ['main']
+    assert workflow['on']['schedule']
     build = workflow['jobs']['build']
     assert "github.event.workflow_run.conclusion == 'success'" in build['if']
-    assert any('radar_reader.py --output _site/index.html' in step.get('run', '') for step in build['steps'])
+    assert any('radar_reader.py --output _site/index.html --database' in step.get('run', '') for step in build['steps'])
+    checkout, = [step for step in build['steps'] if step.get('uses', '').startswith('actions/checkout@')]
+    assert checkout['with']['fetch-depth'] == '0'
     upload, = [step for step in build['steps'] if step.get('uses', '').startswith('actions/upload-pages-artifact@')]
     assert upload['with']['path'] == '_site'
     deploy = workflow['jobs']['deploy']
