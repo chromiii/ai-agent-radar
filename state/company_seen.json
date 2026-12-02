@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.anthropic.com/claude-haiku-5-5": "2026-11-18",
-    "https://www.anthropic.com/claude-opus-5-5": "2026-11-18",
-    "https://mistral.ai/news/voxtral-3/": "2026-11-18",
-    "https://mistral.ai/news/mistral-x-cloudera/": "2026-11-18",
     "https://www.cursor.com/automate": "2026-11-19",
     "https://console.byteplus.com/ark/region:ap-southeast-1/experience/gen_image?model=dola-seedream-5-5-261028": "2026-11-19",
     "https://mistral.ai/news/build-with-studio/": "2026-11-20",
@@ -74,6 +70,12 @@
     "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-01",
     "https://www.minimax.io/blog/minimax-m31f": "2026-12-01",
     "https://www.minimax.io/models/text/m3": "2026-12-01",
-    "https://www.minimax.io/blog": "2026-12-01"
+    "https://www.minimax.io/blog": "2026-12-01",
+    "https://www.anthropic.com/claude-haiku-5-5": "2026-12-02",
+    "https://www.anthropic.com/claude-opus-5-5": "2026-12-02",
+    "https://mistral.ai/news/voxtral-3/": "2026-12-02",
+    "https://github.blog/enterprise-software/": "2026-12-02",
+    "https://github.blog/open-source/": "2026-12-02",
+    "https://mistral.ai/news/mistral-x-cloudera/": "2026-12-02"
   }
 }
