@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.cursor.com/automate": "2026-11-19",
-    "https://console.byteplus.com/ark/region:ap-southeast-1/experience/gen_image?model=dola-seedream-5-5-261028": "2026-11-19",
-    "https://mistral.ai/news/build-with-studio/": "2026-11-20",
-    "https://status.deepseek.com/": "2026-11-20",
-    "https://api-docs.deepseek.com/api/create-chat-completion": "2026-11-20",
-    "https://api-docs.deepseek.com/updates": "2026-11-20",
     "https://www.kimi.com/agent": "2026-11-21",
     "https://openai.com/api/": "2026-11-21",
     "https://www.microsoft.com/en-us/copilot/resources/agents": "2026-11-21",
@@ -76,6 +70,11 @@
     "https://mistral.ai/news/voxtral-3/": "2026-12-02",
     "https://github.blog/enterprise-software/": "2026-12-02",
     "https://github.blog/open-source/": "2026-12-02",
-    "https://mistral.ai/news/mistral-x-cloudera/": "2026-12-02"
+    "https://mistral.ai/news/mistral-x-cloudera/": "2026-12-02",
+    "https://mistral.ai/news/build-with-studio/": "2026-12-04",
+    "https://status.deepseek.com/": "2026-12-04",
+    "https://www.cursor.com/automate": "2026-12-04",
+    "https://www.minimax.io/blog/m4": "2026-12-04",
+    "https://mistral.ai/news/keyrings-textorca-watermark/": "2026-12-04"
   }
 }
