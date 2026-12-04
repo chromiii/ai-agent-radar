@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.kimi.com/agent": "2026-11-21",
-    "https://openai.com/api/": "2026-11-21",
-    "https://www.microsoft.com/en-us/copilot/resources/agents": "2026-11-21",
-    "https://www.kimi.com/code": "2026-11-21",
-    "https://autoglm.zhipuai.cn/?channel=official": "2026-11-21",
-    "https://www.zhipuai.cn/zh/research/156": "2026-11-21",
-    "https://www.zhipuai.cn/zh/research/155": "2026-11-21",
-    "https://www.zhipuai.cn/zh/research/145": "2026-11-21",
-    "https://autoglm.zhipuai.cn": "2026-11-21",
-    "https://zcode.z.ai/cn": "2026-11-21",
-    "https://bigmodel.cn": "2026-11-21",
-    "https://www.minimax.io/blog/minimax-h3": "2026-11-21",
     "https://api-docs.deepseek.com/guides/build_a_chatbot/": "2026-11-24",
     "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-11-24",
     "https://api-docs.deepseek.com/api/create-chat-completion/": "2026-11-24",
@@ -75,6 +63,17 @@
     "https://status.deepseek.com/": "2026-12-04",
     "https://www.cursor.com/automate": "2026-12-04",
     "https://www.minimax.io/blog/m4": "2026-12-04",
-    "https://mistral.ai/news/keyrings-textorca-watermark/": "2026-12-04"
+    "https://mistral.ai/news/keyrings-textorca-watermark/": "2026-12-04",
+    "https://openai.com/api/": "2026-12-05",
+    "https://www.microsoft.com/en-us/copilot/resources/agents": "2026-12-05",
+    "https://www.kimi.com/code": "2026-12-05",
+    "https://autoglm.zhipuai.cn/?channel=official": "2026-12-05",
+    "https://www.zhipuai.cn/zh/research/156": "2026-12-05",
+    "https://www.zhipuai.cn/zh/research/155": "2026-12-05",
+    "https://www.zhipuai.cn/zh/research/145": "2026-12-05",
+    "https://autoglm.zhipuai.cn": "2026-12-05",
+    "https://zcode.z.ai/cn": "2026-12-05",
+    "https://bigmodel.cn": "2026-12-05",
+    "https://www.minimax.io/blog/minimax-h3": "2026-12-05"
   }
 }
