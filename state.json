@@ -8,6 +8,7 @@
     "hf_space::https://huggingface.co/spaces/Danchi17/agent-memory-integrity-leaderboard",
     "hf_space::https://huggingface.co/spaces/Dingwang/agent-json-leaderboard-static",
     "hf_space::https://huggingface.co/spaces/Dpaulin20/agent-harness-leaderboard",
+    "hf_space::https://huggingface.co/spaces/Metamynd-AI/Agent-Governance-Leaderboard",
     "hf_space::https://huggingface.co/spaces/Noihat/repro-appworld-ul-benchmarking-diverse-agent-user-interactions-for-tool-use",
     "hf_space::https://huggingface.co/spaces/Noihat/repro-ppt-eval-a-benchmark-for-computer-use-agents-on-powerpoint-tasks",
     "hf_space::https://huggingface.co/spaces/Rogergrosado/GAIA-Benchmark-Agent",
@@ -17,6 +18,7 @@
     "hf_space::https://huggingface.co/spaces/acnbartholomew/agent-guardrails-leaderboard",
     "hf_space::https://huggingface.co/spaces/agent-memory-leaderboard/leaderboard",
     "hf_space::https://huggingface.co/spaces/alirezaaminzadeh/soc-agent-leaderboard",
+    "hf_space::https://huggingface.co/spaces/ehabkhedr-research/arabic-business-agent-eval-leaderboard",
     "hf_space::https://huggingface.co/spaces/gaia-benchmark/leaderboard",
     "hf_space::https://huggingface.co/spaces/galileo-ai/agent-leaderboard",
     "hf_space::https://huggingface.co/spaces/harasubhojit/gaia-benchmark-agent",
@@ -35,6 +37,7 @@
     "hf_space::https://huggingface.co/spaces/sindhushekar23/Gaia-benchmark-agent",
     "hf_space::https://huggingface.co/spaces/smolagents/computer-use-agent",
     "hf_space::https://huggingface.co/spaces/sumangempire/gaia-agent-challenge",
+    "hf_space::https://huggingface.co/spaces/wolfnuker/agent-web-leaderboard",
     "paper::2601.15351",
     "paper::2608.22237",
     "paper::2609.15364",
@@ -1192,6 +1195,7 @@
     "paper::2612.06258",
     "paper::2612.06285",
     "paper::2612.06301",
+    "paper::2612.06310",
     "paper::2612.06322"
   ]
 }
