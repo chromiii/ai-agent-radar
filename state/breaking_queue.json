@@ -16,6 +16,22 @@
       "status": "pending",
       "history": [],
       "source_kind": "official_github_release"
+    },
+    "bn-90bf4fed4b19": {
+      "id": "bn-90bf4fed4b19",
+      "title": "crewAIInc/crewAI: 1.15.50",
+      "source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "report_paths": [],
+      "impact_categories": [
+        "security"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
     }
   }
 }
