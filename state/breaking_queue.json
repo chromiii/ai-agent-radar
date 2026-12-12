@@ -32,6 +32,38 @@
       "status": "pending",
       "history": [],
       "source_kind": "official_github_release"
+    },
+    "bn-899ef80483cc": {
+      "id": "bn-899ef80483cc",
+      "title": "langchain-ai/langgraph: langgraph==1.3.3",
+      "source_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
+    },
+    "bn-3f98d17201c9": {
+      "id": "bn-3f98d17201c9",
+      "title": "langchain-ai/langgraph: langgraph-sdk==0.4.17",
+      "source_url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
     }
   }
 }
