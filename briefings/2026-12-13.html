@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AI Agent Radar · 每周精选</title></head>
+<body style="padding:0;margin:0;background:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f1f5f9">
+<tr><td align="center" style="padding:24px 12px 34px">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0"
+style="max-width:680px;background:#f8fafc;border-radius:20px;overflow:hidden">
+<tr><td style="background:#0f172a;padding:32px 28px 30px">
+<p style="color:#93c5fd;font-size:11px;letter-spacing:2px;font-weight:700;margin:0 0 14px">AI AGENT RADAR · WEEKLY EDITION</p>
+<h1 style="color:#ffffff;font-size:27px;line-height:1.35;margin:0 0 9px">你的每周 AI Agent 情报</h1>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.65;margin:0">重要进展 · 公司动态 · Breaking Desk · 本周 LangChain 学习任务</p>
+</td></tr>
+<tr><td style="padding:22px 26px 14px">
+<p style="font-size:12px;line-height:1.6;color:#64748b;margin:0">
+一封邮件看完本周变化。每条消息可点开原始来源；Breaking 候选仍需人工确认。</p>
+</td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><p style="margin:8px 0 14px;color:#475569;font-size:14px;line-height:1.75">覆盖区间：2026-12-07 至 2026-12-13。资讯按已收集报告整理，报告日不等于事件发布日期。</p></td></tr></table></td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><h2 style="color:#0f172a;margin:0 0 16px;font-size:19px;line-height:1.4;font-weight:750">本周先看这 3 件事</h2>
+<p style="margin:8px 0 14px;color:#475569;font-size:14px;line-height:1.75">下面是已在 Weekly Radar 中整理过、带原始来源的工程要点；不是让你自己再去解读一长串标题。</p>
+<ol style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>代理记忆演化与投毒风险</strong></li>
+</ol>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>发生了什么</strong>：本周一篇论文把记忆演化视为跨任务持续影响决策的反馈回路，并研究其投毒问题。</li>
+<li style="padding:5px 0"><strong>实际有什么用</strong>：需要跨任务复用经验的代理，需评估记忆写入与读取的信任边界。</li>
+<li style="padding:5px 0"><strong>你可以怎么练</strong>：用本地字典模拟三条记忆条目，其中一条标记为不可信，写一个过滤函数在读取时剔除它，并记录过滤前后结果。</li>
+<li style="padding:5px 0"><strong>原始来源</strong>：<a href="https://arxiv.org/abs/2612.06851" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">点此阅读</a></li>
+</ul>
+<ol style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>超长程任务的经验迁移评测</strong></li>
+</ol>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>发生了什么</strong>：本周 DejaVuBench 提出六类超长程任务套件，单次运行处理远超上下文窗口的新 token。</li>
+<li style="padding:5px 0"><strong>实际有什么用</strong>：评估代理在长流程、多中断场景下的经验复用能力。</li>
+<li style="padding:5px 0"><strong>你可以怎么练</strong>：用本地小任务列表模拟三段任务流，手工记录哪些经验可复用、哪些因策略变化失效。</li>
+<li style="padding:5px 0"><strong>原始来源</strong>：<a href="https://arxiv.org/abs/2612.10884" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">点此阅读</a></li>
+</ul>
+<ol style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>移动端代理安全合规评测</strong></li>
+</ol>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>发生了什么</strong>：本周 MobileWorld-Safety 指出既有基准只覆盖部分风险，提出更全面的移动端安全评测。</li>
+<li style="padding:5px 0"><strong>实际有什么用</strong>：涉及个人数据、支付与设备设置的移动助手需做安全边界检查。</li>
+<li style="padding:5px 0"><strong>你可以怎么练</strong>：用本地动作列表模拟五个手机操作，标注哪些涉及敏感数据或支付，并写出拦截规则。</li>
+<li style="padding:5px 0"><strong>原始来源</strong>：<a href="https://arxiv.org/abs/2612.07271" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">点此阅读</a></li>
+</ul></td></tr></table></td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><h2 style="color:#0f172a;margin:0 0 16px;font-size:19px;line-height:1.4;font-weight:750">本周关注的变化</h2>
+<p style="margin:8px 0 14px;color:#475569;font-size:14px;line-height:1.75">首次收录以保留的 Radar 报告为准。</p>
+<h3 style="color:#334155;margin:16px 0 8px;font-size:16px;line-height:1.45">Coding Agent</h3>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><a href="https://huggingface.co/papers/2612.16984" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Can Coding Agents Build Search Engines?</a> · 发布 2026-12-11 · 首次收录 2026-12-11</li>
+<li style="padding:5px 0"><a href="https://huggingface.co/papers/2612.17346" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Code as Pixels: Language Model Programs for Better Image Diffusion</a> · 发布 2026-12-11 · 首次收录 2026-12-11</li>
+<li style="padding:5px 0"><a href="https://arxiv.org/abs/2612.17324v1" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">PhysHow: Grounding Procedural Knowledge into Physical Experience</a> · 发布 2026-12-10 · 首次收录 2026-12-11</li>
+</ul>
+<h3 style="color:#334155;margin:16px 0 8px;font-size:16px;line-height:1.45">Agent 框架与评测</h3>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><a href="https://arxiv.org/abs/2612.15274v1" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Authorizing Agent Tool Calls on Clean Model State</a> · 发布 2026-12-09 · 首次收录 2026-12-10</li>
+<li style="padding:5px 0"><a href="https://arxiv.org/abs/2612.11711v1" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Action Decision Models for Computer Use</a> · 发布 2026-12-07 · 首次收录 2026-12-09</li>
+</ul>
+<h3 style="color:#334155;margin:16px 0 8px;font-size:16px;line-height:1.45">AI 公司与产品</h3>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><a href="https://qwenlm.github.io/blog/page/2/" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Qwen Blog: Next »</a> · 发布日期未标注 · 首次收录 2026-12-12</li>
+<li style="padding:5px 0"><a href="https://manus.im/features/wide-research" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Manus: Wide Research</a> · 发布日期未标注 · 首次收录 2026-12-12</li>
+<li style="padding:5px 0"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">Google DeepMind Blog: Developer tools</a> · 发布日期未标注 · 首次收录 2026-12-12</li>
+</ul></td></tr></table></td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><h2 style="color:#0f172a;margin:0 0 16px;font-size:19px;line-height:1.4;font-weight:750">Breaking Desk · 待核验 / 已确认</h2>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><a href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">langchain-ai/langgraph: langgraph==1.3.3</a> — 候选待核验，high，ID：<code style="font-family:Consolas,monospace;background:#eef2f7;padding:2px 5px;border-radius:4px">bn-899ef80483cc</code></li>
+<li style="padding:5px 0"><a href="https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">langchain-ai/langgraph: langgraph-sdk==0.4.17</a> — 候选待核验，high，ID：<code style="font-family:Consolas,monospace;background:#eef2f7;padding:2px 5px;border-radius:4px">bn-3f98d17201c9</code></li>
+</ul>
+<p style="margin:8px 0 14px;color:#475569;font-size:14px;line-height:1.75">注意：Breaking 候选需要复核真实性、影响范围和是否已经解决；默认不触发独立邮件。</p></td></tr></table></td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><h2 style="color:#0f172a;margin:0 0 16px;font-size:19px;line-height:1.4;font-weight:750">本周 LangChain 学习路线</h2>
+<p style="margin:8px 0 14px;color:#475569;font-size:14px;line-height:1.75">进度由你主动标记；复习日期只是一条建议，不代表自动测出的掌握水平。</p>
+<ol style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0"><strong>LangChain Runnable 与调用链</strong>（开始，约 25 分钟）</li>
+</ol>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0">目标：用 RunnableLambda 和管道组合两个确定性步骤，区分输入、转换、输出</li>
+<li style="padding:5px 0">完成标准：运行示例后修改关键词映射，使两个输入得到不同结果</li>
+<li style="padding:5px 0"><a href="https://docs.langchain.com/oss/python/langchain/overview" style="color:#2563eb;text-decoration:underline;font-weight:600" target="_blank" rel="noopener noreferrer">官方文档</a></li>
+<li style="padding:5px 0">课程 ID：<code style="font-family:Consolas,monospace;background:#eef2f7;padding:2px 5px;border-radius:4px">lc01-runnables</code></li>
+</ul></td></tr></table></td></tr>
+<tr><td style="padding:0 26px 18px"><table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border:1px solid #e2e8f0;border-radius:14px;background:#ffffff"><tr><td style="padding:22px 24px"><h2 style="color:#0f172a;margin:0 0 16px;font-size:19px;line-height:1.4;font-weight:750">阅读与管理入口</h2>
+<ul style="padding-left:23px;margin:8px 0 12px;color:#334155;font-size:14px;line-height:1.75">
+<li style="padding:5px 0">所有来源链接都已直接放进上面的条目，邮件内即可读完重点；无需下载 Markdown。</li>
+<li style="padding:5px 0">需要更新学习状态或处理 Breaking 候选时，使用仓库 GitHub Actions 对应的手动入口。</li>
+</ul></td></tr></table></td></tr>
+<tr><td style="padding:10px 30px 25px">
+<p style="color:#94a3b8;font-size:11px;line-height:1.7;margin:0">
+此邮件由 AI Agent Radar 整理。Radar 收录日期不一定等于正式发布日期；
+新闻摘要仅供筛选阅读，不代表已完成独立事实核验。</p>
+</td></tr>
+</table>
+</td></tr></table></body></html>
