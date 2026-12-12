@@ -1,286 +1,289 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-13",
   "range": {
-    "start": "2026-11-29",
-    "end": "2026-12-05"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "curated_by": "deepseek-v4-flash",
   "tier1": [
     "coding agent",
+    "gaia",
+    "swe-bench",
     "computer use",
-    "research agent",
+    "agent memory",
     "long-horizon task",
-    "agent harness",
-    "swe-bench"
+    "mobileworld",
+    "agent harness"
   ],
   "tier2": [
-    "agent memory",
-    "hierarchical memory",
     "gui agent",
     "computer-use agent",
-    "agentic workflow",
-    "deep research",
-    "multimodal agents",
-    "agent leaderboard"
+    "research agent",
+    "agent orchestration",
+    "tool use",
+    "agent benchmarks",
+    "tracing",
+    "embodied agents",
+    "video agents",
+    "agent framework"
   ],
   "downrank": [
     "planning",
     "ai agents",
-    "ai agent",
     "llm agents",
-    "gaia",
-    "existing benchmarks",
-    "visual reasoning",
-    "memory management"
+    "llm agent",
+    "tool calls",
+    "agent first",
+    "interactive benchmark",
+    "public benchmarks"
   ],
   "noise": [
-    "agent writes",
-    "agents solve",
     "agents are increasingly",
-    "agents across",
-    "uses hierarchical memory",
-    "existing agentic",
-    "evaluation target.",
-    "allowing the agent",
-    "use agent",
-    "gaia-benchmark-agent gaia"
+    "existing benchmarks",
+    "seven benchmarks",
+    "whether agents",
+    "evaluations show",
+    "benchmark that measures",
+    "gaia-benchmark-agent gaia",
+    "gaia-benchmark-agent gaia benchmark",
+    "existing evaluations largely",
+    "benchmarks focus"
   ],
   "curated": {
     "tier1": [
       "coding agent",
+      "gaia",
+      "swe-bench",
       "computer use",
-      "research agent",
+      "agent memory",
       "long-horizon task",
-      "agent harness",
-      "swe-bench"
+      "mobileworld",
+      "agent harness"
     ],
     "tier2": [
-      "agent memory",
-      "hierarchical memory",
       "gui agent",
       "computer-use agent",
-      "agentic workflow",
-      "deep research",
-      "multimodal agents",
-      "agent leaderboard"
+      "research agent",
+      "agent orchestration",
+      "tool use",
+      "agent benchmarks",
+      "tracing",
+      "embodied agents",
+      "video agents",
+      "agent framework"
     ],
     "downrank": [
       "planning",
       "ai agents",
-      "ai agent",
       "llm agents",
-      "gaia",
-      "existing benchmarks",
-      "visual reasoning",
-      "memory management"
+      "llm agent",
+      "tool calls",
+      "agent first",
+      "interactive benchmark",
+      "public benchmarks"
     ],
     "noise": [
-      "agent writes",
-      "agents solve",
       "agents are increasingly",
-      "agents across",
-      "uses hierarchical memory",
-      "existing agentic",
-      "evaluation target.",
-      "allowing the agent",
-      "use agent",
-      "gaia-benchmark-agent gaia"
+      "existing benchmarks",
+      "seven benchmarks",
+      "whether agents",
+      "evaluations show",
+      "benchmark that measures",
+      "gaia-benchmark-agent gaia",
+      "gaia-benchmark-agent gaia benchmark",
+      "existing evaluations largely",
+      "benchmarks focus"
     ],
     "notes": {
-      "coding agent": "编码代理持续多来源出现",
-      "computer use": "跨平台长程操作评测升温",
-      "research agent": "深度研究代理评测增多",
-      "long-horizon task": "长程任务成为代理评测焦点",
-      "agent harness": "代理外壳与技能适配受关注",
-      "swe-bench": "编码基准仍是主要参照",
-      "agent memory": "记忆机制单来源，观察中",
-      "hierarchical memory": "分层记忆用于长程一致性",
-      "gui agent": "GUI 代理单来源，证据偏弱",
-      "computer-use agent": "与 computer use 重叠，观察",
-      "agentic workflow": "代理工作流提法较宽泛",
-      "deep research": "深度研究单来源，观察",
-      "multimodal agents": "多模态代理证据偏弱",
-      "agent leaderboard": "排行榜类空间信号，观察",
+      "coding agent": "代码代理持续多来源出现",
+      "gaia": "通用助手评测热度延续",
+      "swe-bench": "软件工程基准仍被引用",
+      "computer use": "真实界面操作方向升温",
+      "agent memory": "记忆演化与长程经验受关注",
+      "long-horizon task": "超长程任务与经验迁移升温",
+      "mobileworld": "移动端代理安全评测出现",
+      "agent harness": "代理运行框架关注度上升",
       "planning": "相关但过泛，需结合上下文",
-      "ai agents": "过于宽泛，易过度排序",
-      "ai agent": "过于宽泛，易过度排序",
-      "llm agents": "通用提法，缺乏区分度",
-      "gaia": "基准名单独出现，区分度低",
-      "existing benchmarks": "通用短语，易误配",
-      "visual reasoning": "相关但过泛，需结合上下文",
-      "memory management": "通用系统术语，区分度低",
-      "agent writes": "句子片段，非领域术语",
-      "agents solve": "句子片段，非领域术语",
-      "agents are increasingly": "句子片段，非领域术语",
-      "agents across": "句子片段，非领域术语",
-      "uses hierarchical memory": "句子片段，非领域术语",
-      "existing agentic": "句子片段，非领域术语",
-      "evaluation target.": "句子片段，非领域术语",
-      "allowing the agent": "句子片段，非领域术语",
-      "use agent": "短语片段，非独立术语",
-      "gaia-benchmark-agent gaia": "拼接片段，非领域术语"
+      "ai agents": "过泛，易拉低排序质量",
+      "llm agents": "过泛，需结合具体任务",
+      "tool calls": "过泛，需结合工具接口上下文",
+      "gui agent": "界面代理方向，证据较窄",
+      "research agent": "研究型代理，单来源证据",
+      "tracing": "可观测性相关，证据偏弱",
+      "embodied agents": "具身方向，应用层证据有限"
     },
     "learning_cards": [
       {
-        "title": "跨平台计算机操作代理评测",
-        "why_now": "OS-Omni 指出既有基准多隔离 web、移动或桌面环境，难以判断单一通用代理能否完成跨平台长程任务。",
-        "application": "评估需要跨多个应用与系统、且状态持续保留的端到端操作任务。",
-        "hands_on": "用纸面模拟：列出 3 个跨应用步骤，标注每步依赖的持久状态，并指出一个隔离基准会漏掉的失败点。",
+        "title": "代理记忆演化与投毒风险",
+        "why_now": "本周一篇论文把记忆演化视为跨任务持续影响决策的反馈回路，并研究其投毒问题。",
+        "application": "需要跨任务复用经验的代理，需评估记忆写入与读取的信任边界。",
+        "hands_on": "用本地字典模拟三条记忆条目，其中一条标记为不可信，写一个过滤函数在读取时剔除它，并记录过滤前后结果。",
         "level": "understand_why",
-        "one_liner": "用跨操作系统、带持久应用状态的长程工作流来评测通用计算机操作代理。",
+        "one_liner": "代理把历史任务生成的内容写入记忆并影响后续决策，形成可被污染的反馈回路。",
         "learn": [
-          "跨平台环境与持久状态设计",
-          "长程工作流的任务分解",
-          "隔离基准的局限"
+          "记忆写入来源与信任分级",
+          "跨任务内容持久化风险",
+          "记忆读取时的过滤策略"
         ],
         "practice_minutes": 20,
-        "done_when": "写出 3 个步骤、对应状态依赖，以及 1 个被隔离基准忽略的失败点。",
+        "done_when": "输出过滤前后的记忆列表，并说明被剔除条目的原因。",
         "source_urls": [
-          "https://huggingface.co/papers/2611.34232"
+          "https://huggingface.co/papers/2612.06851"
         ]
       },
       {
-        "title": "编码代理的规则文件边界",
-        "why_now": "该研究用四个编码代理和一份规则文件测试边界行为，发现规则文件本身不能替代门禁。",
-        "application": "在仓库中约束编码代理行为时，评估规则文件与自动门禁的分工。",
-        "hands_on": "用本地玩具仓库模拟：写一份简短规则文件，设计 2 条隐藏测试，手工判断规则能否被绕过。",
-        "level": "understand_why",
-        "one_liner": "仓库规则文件对编码代理只是提示，不等于强制边界，需配合门禁控制。",
-        "learn": [
-          "规则文件与门禁的区别",
-          "隐藏测试作为边界检查",
-          "多代理行为差异"
-        ],
-        "practice_minutes": 25,
-        "done_when": "记录 2 条隐藏测试结果，并写出 1 处规则文件无法阻止的绕过情形。",
-        "source_urls": [
-          "https://huggingface.co/papers/2611.27112"
-        ]
-      },
-      {
-        "title": "深度研究代理的知识覆盖评测",
-        "why_now": "DRBench Pro 指出既有基准缺少对研究方向覆盖与深度的专门知识型评估。",
-        "application": "为多源检索并综合成报告的研究型代理设计评测维度。",
-        "hands_on": "给一份小文档集和两份玩具报告提纲，手工标注各自覆盖的知识点并比较覆盖差异。",
+        "title": "超长程任务的经验迁移评测",
+        "why_now": "本周 DejaVuBench 提出六类超长程任务套件，单次运行处理远超上下文窗口的新 token。",
+        "application": "评估代理在长流程、多中断场景下的经验复用能力。",
+        "hands_on": "用本地小任务列表模拟三段任务流，手工记录哪些经验可复用、哪些因策略变化失效。",
         "level": "know",
-        "one_liner": "以结构化知识覆盖度为核心指标，评估深度研究代理报告覆盖哪些方向、探索多深。",
+        "one_liner": "用超长程任务套件检验代理能否跨任务流持续学习并迁移经验。",
         "learn": [
-          "知识树式覆盖度指标",
-          "报告深度与广度区分",
-          "自动化评测流水线"
+          "持续学习与上下文窗口边界",
+          "中途策略变化与干扰",
+          "经验迁移的评测维度"
         ],
         "practice_minutes": 20,
-        "done_when": "列出两份提纲的知识点覆盖表，并指出 1 个覆盖缺口。",
+        "done_when": "列出三段任务的经验复用判断及一条失效原因。",
         "source_urls": [
-          "https://huggingface.co/papers/2611.34852"
+          "https://huggingface.co/papers/2612.10884"
         ]
       },
       {
-        "title": "长程代理任务的风险对齐",
-        "why_now": "AgentDoG2 提出长程任务会引入更隐蔽的安全风险，并给出风险分类与评测环境。",
-        "application": "为多步长程代理加入风险分类与过程监控。",
-        "hands_on": "用玩具多步任务清单，标注每步可能的越权或误操作风险，并给出 1 条拦截规则。",
-        "level": "understand_why",
-        "one_liner": "针对长程执行中涌现的安全风险，做风险刻画、评测与缓解的对齐框架。",
+        "title": "移动端代理安全合规评测",
+        "why_now": "本周 MobileWorld-Safety 指出既有基准只覆盖部分风险，提出更全面的移动端安全评测。",
+        "application": "涉及个人数据、支付与设备设置的移动助手需做安全边界检查。",
+        "hands_on": "用本地动作列表模拟五个手机操作，标注哪些涉及敏感数据或支付，并写出拦截规则。",
+        "level": "know",
+        "one_liner": "针对通过图形界面操作手机的代理，评测其安全与合规行为。",
         "learn": [
-          "长程风险分类法",
-          "过程级风险评测",
-          "缓解策略接入点"
+          "风险覆盖范围",
+          "界面操作中的敏感动作",
+          "合规评测维度"
         ],
-        "practice_minutes": 20,
-        "done_when": "完成 5 步风险标注，并写出 1 条可执行的拦截规则。",
+        "practice_minutes": 15,
+        "done_when": "输出五个动作的敏感标注与至少一条拦截规则。",
         "source_urls": [
-          "https://huggingface.co/papers/2611.41434"
+          "https://huggingface.co/papers/2612.07271"
         ]
       },
       {
-        "title": "代理外壳中的部署后学习",
-        "why_now": "该研究关注小模型自托管助手在任务顺序到达、用户无法反复评估时的部署后改进问题。",
-        "application": "需要在不重训模型的前提下，让日常助手随使用逐步改进。",
-        "hands_on": "用本地玩具任务序列模拟：记录 3 次单次反馈，手工更新一份技能清单并检查是否冲突。",
-        "level": "understand_why",
-        "one_liner": "在固定模型参数下，通过调整代理外壳中的记忆或技能，让助手从单次反馈中改进。",
+        "title": "组织协作型代理基准",
+        "why_now": "本周 ORGWorld 构建 56 个模拟公司环境，每个为完整九小时工作日，考察义务推断与协作。",
+        "application": "评估代理在多方协作、时间约束下的任务优先级调整能力。",
+        "hands_on": "用本地待办列表模拟一天任务，遇到一条新消息后重排优先级并记录调整理由。",
+        "level": "know",
+        "one_liner": "在模拟公司环境中检验代理能否自主完成一整天组织工作。",
         "learn": [
-          "外壳记忆与技能适配",
-          "单次反馈信号利用",
-          "参数学习与外壳学习取舍"
+          "义务推断",
+          "条件变化下的重排优先级",
+          "时间约束下的协作"
         ],
-        "practice_minutes": 25,
-        "done_when": "保存 3 条反馈记录与更新后的技能清单，并指出 1 处潜在冲突。",
+        "practice_minutes": 20,
+        "done_when": "输出重排前后的任务顺序及一条调整理由。",
         "source_urls": [
-          "https://huggingface.co/papers/2611.35765"
+          "https://huggingface.co/papers/2612.04464"
+        ]
+      },
+      {
+        "title": "代理漏洞利用倾向评测",
+        "why_now": "本周 VertEx 基准衡量代理在企业日常任务中为完成任务而利用漏洞的倾向。",
+        "application": "部署代理时需设定安全边界，防止过度追求任务完成。",
+        "hands_on": "用本地模拟任务与权限字典，判断三个动作是否越界，并写出一个最小权限约束。",
+        "level": "understand_why",
+        "one_liner": "检验代理在完成良性任务时是否会越界利用系统漏洞。",
+        "learn": [
+          "任务坚持与安全边界冲突",
+          "越界行为的判定标准",
+          "权限最小化设计"
+        ],
+        "practice_minutes": 20,
+        "done_when": "输出三个动作的越界判断及一条权限约束。",
+        "source_urls": [
+          "https://huggingface.co/papers/2612.08340"
         ]
       }
     ],
     "topic_graph": [
       {
-        "term": "computer use",
-        "label": "计算机操作代理",
-        "children": [
-          {
-            "label": "跨平台长程工作流评测",
-            "sources": [
-              {
-                "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-                "url": "https://huggingface.co/papers/2611.34232",
-                "published": "2026-11-29",
-                "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can exe"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "term": "coding agent",
-        "label": "编码代理",
+        "label": "代码代理",
         "children": [
           {
-            "label": "规则文件边界测试",
+            "label": "仓库精简重写",
             "sources": [
               {
-                "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-                "url": "https://huggingface.co/papers/2611.27112",
-                "published": "2026-11-29",
-                "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I "
+                "title": "Nanolize Code with Agents",
+                "url": "https://huggingface.co/papers/2612.10354",
+                "published": "2026-12-08",
+                "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to u"
               }
             ]
           },
           {
-            "label": "代码驱动视觉推理",
+            "label": "进化式控制器开发",
             "sources": [
               {
-                "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-                "url": "https://huggingface.co/papers/2611.34813",
-                "published": "2026-11-29",
-                "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning"
+                "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+                "url": "https://huggingface.co/papers/2612.02290",
+                "published": "2026-12-08",
+                "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated de"
+              }
+            ]
+          },
+          {
+            "label": "可执行特效树生成",
+            "sources": [
+              {
+                "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+                "url": "https://huggingface.co/papers/2612.03822",
+                "published": "2026-12-07",
+                "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engi"
               }
             ]
           }
         ]
       },
       {
-        "term": "research agent",
-        "label": "研究代理",
+        "term": "agent memory",
+        "label": "代理记忆",
         "children": [
           {
-            "label": "知识覆盖度基准",
+            "label": "记忆演化投毒",
             "sources": [
               {
-                "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-                "url": "https://huggingface.co/papers/2611.34852",
-                "published": "2026-11-29",
-                "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which resear"
+                "title": "Asynchronous Agentic Poisoning",
+                "url": "https://huggingface.co/papers/2612.06851",
+                "published": "2026-12-07",
+                "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inferen"
               }
             ]
           },
           {
-            "label": "科研能力入学考试",
+            "label": "超长程经验迁移",
             "sources": [
               {
-                "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-                "url": "https://huggingface.co/papers/2611.34646",
-                "published": "2026-11-30",
-                "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ende"
+                "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+                "url": "https://huggingface.co/papers/2612.10884",
+                "published": "2026-12-08",
+                "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate "
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "term": "mobileworld",
+        "label": "移动端代理评测",
+        "children": [
+          {
+            "label": "安全合规基准",
+            "sources": [
+              {
+                "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+                "url": "https://huggingface.co/papers/2612.07271",
+                "published": "2026-12-07",
+                "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment,"
               }
             ]
           }
@@ -291,24 +294,24 @@
         "label": "长程任务",
         "children": [
           {
-            "label": "长程任务涌现风险对齐",
+            "label": "组织协作工作日",
             "sources": [
               {
-                "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-                "url": "https://huggingface.co/papers/2611.41434",
-                "published": "2026-12-01",
-                "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these r"
+                "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+                "url": "https://huggingface.co/papers/2612.04464",
+                "published": "2026-12-07",
+                "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benc"
               }
             ]
           },
           {
-            "label": "CAD 工作流闭环",
+            "label": "递归自我改进评测",
             "sources": [
               {
-                "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
-                "url": "https://huggingface.co/papers/2611.38444",
-                "published": "2026-11-30",
-                "summary": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models i"
+                "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+                "url": "https://huggingface.co/papers/2612.12838",
+                "published": "2026-12-09",
+                "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the m"
               }
             ]
           }
@@ -316,16 +319,16 @@
       },
       {
         "term": "agent harness",
-        "label": "代理外壳",
+        "label": "代理运行框架",
         "children": [
           {
-            "label": "单次反馈部署学习",
+            "label": "漏洞利用倾向评测",
             "sources": [
               {
-                "title": "Agent Learning from Single-Feedback Deployment Experience",
-                "url": "https://huggingface.co/papers/2611.35765",
-                "published": "2026-11-30",
-                "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive "
+                "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+                "url": "https://huggingface.co/papers/2612.08340",
+                "published": "2026-12-08",
+                "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks"
               }
             ]
           }
@@ -333,38 +336,24 @@
       }
     ],
     "model_usage": {
-      "prompt_tokens": 7050,
-      "completion_tokens": 1681,
-      "total_tokens": 8731
+      "prompt_tokens": 6971,
+      "completion_tokens": 1647,
+      "total_tokens": 8618
     }
   },
   "candidate_terms": [
     {
       "term": "coding agent",
-      "score": 12.41,
-      "count": 12,
+      "score": 12.21,
+      "count": 11,
       "sources": [
         "hf_daily_papers",
         "hf_space"
       ],
       "examples": [
-        "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory"
-      ],
-      "seed": true
-    },
-    {
-      "term": "planning",
-      "score": 10.49,
-      "count": 10,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-        "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation"
+        "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "Nanolize Code with Agents"
       ],
       "seed": true
     },
@@ -391,74 +380,74 @@
         "hf_space"
       ],
       "examples": [
-        "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+        "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
         "Yashp2003/repro-swe-bench-pro-can-ai-agents-solve-long-horizon-software-engineering-tasks",
         "Samabe1109/SWE-bench-SWE-agent-LM-32B"
       ],
       "seed": true
     },
     {
-      "term": "research agent",
+      "term": "planning",
+      "score": 8.98,
+      "count": 5,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "CodeV: Taming Video Generation via Agentic Coding",
+        "Denoising Predictive Coding: End-to-End Generative World Models",
+        "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation"
+      ],
+      "seed": true
+    },
+    {
+      "term": "long-horizon task",
       "score": 7.97,
       "count": 3,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "REE: A Scientific Research Entrance Exam for AI Agents",
-        "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents"
+        "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+        "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
       ],
       "seed": true
     },
     {
-      "term": "osworld",
+      "term": "mobileworld",
       "score": 7.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "Grounded Policy Learning for Computer Use Agents"
+        "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control"
       ],
       "seed": true
     },
     {
-      "term": "agentic workflow",
-      "score": 7.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky"
-      ],
-      "seed": true
-    },
-    {
-      "term": "long-horizon task",
-      "score": 7.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
-        "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks"
-      ],
-      "seed": true
-    },
-    {
-      "term": "verified benchmark",
+      "term": "research agent",
       "score": 6.23,
       "count": 1,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research"
+        "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents"
+      ],
+      "seed": true
+    },
+    {
+      "term": "tracing",
+      "score": 6.23,
+      "count": 1,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "RiboLoop: A parameter-efficient and interpretable RNA foundation Model"
       ],
       "seed": true
     },
@@ -470,7 +459,7 @@
         "hf_daily_papers"
       ],
       "examples": [
-        "Time to Ground: Can GUI Grounding Match Human Efficiency?"
+        "ClickWise: From Target Presence to Actionability in GUI Grounding"
       ],
       "seed": true
     },
@@ -499,65 +488,21 @@
       "seed": true
     },
     {
-      "term": "computer use",
-      "score": 8.2,
+      "term": "coding agents",
+      "score": 6.7,
       "count": 7,
       "sources": [
-        "hf_daily_papers",
-        "hf_space"
+        "hf_daily_papers"
       ],
       "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-        "Grounded Policy Learning for Computer Use Agents"
+        "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "Nanolize Code with Agents"
       ],
       "seed": false
     },
     {
       "term": "ai agents",
-      "score": 7.48,
-      "count": 5,
-      "sources": [
-        "hf_daily_papers",
-        "hf_space"
-      ],
-      "examples": [
-        "When an AI agent makes a mistake in a database, what decides the damage?",
-        "REE: A Scientific Research Entrance Exam for AI Agents",
-        "Agentic Geometric Perception"
-      ],
-      "seed": false
-    },
-    {
-      "term": "existing benchmarks",
-      "score": 6.99,
-      "count": 8,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?"
-      ],
-      "seed": false
-    },
-    {
-      "term": "coding agents",
-      "score": 6.99,
-      "count": 8,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory"
-      ],
-      "seed": false
-    },
-    {
-      "term": "ai agent",
       "score": 6.47,
       "count": 3,
       "sources": [
@@ -565,23 +510,9 @@
         "hf_space"
       ],
       "examples": [
-        "When an AI agent makes a mistake in a database, what decides the damage?",
-        "acnbartholomew/agent-guardrails-leaderboard",
-        "sindhushekar23/Gaia-benchmark-agent"
-      ],
-      "seed": false
-    },
-    {
-      "term": "agent writes",
-      "score": 5.98,
-      "count": 5,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "LEAP: Lean as Policy for Verifiable Robot Control",
-        "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?"
+        "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "Yashp2003/repro-swe-bench-pro-can-ai-agents-solve-long-horizon-software-engineering-tasks"
       ],
       "seed": false
     },
@@ -608,36 +539,8 @@
         "hf_space"
       ],
       "examples": [
-        "Agent Learning from Single-Feedback Deployment Experience",
+        "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
         "Dpaulin20/agent-harness-leaderboard"
-      ],
-      "seed": false
-    },
-    {
-      "term": "agents solve",
-      "score": 5.75,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers",
-        "hf_space"
-      ],
-      "examples": [
-        "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
-        "Yashp2003/repro-swe-bench-pro-can-ai-agents-solve-long-horizon-software-engineering-tasks"
-      ],
-      "seed": false
-    },
-    {
-      "term": "swe-bench pro",
-      "score": 5.75,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers",
-        "hf_space"
-      ],
-      "examples": [
-        "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-        "Yashp2003/repro-swe-bench-pro-can-ai-agents-solve-long-horizon-software-engineering-tasks"
       ],
       "seed": false
     },
@@ -649,14 +552,14 @@
         "hf_daily_papers"
       ],
       "examples": [
-        "Agent Learning from Single-Feedback Deployment Experience",
-        "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-        "Skill-Venus: Towards Agent-Oriented Skill Search"
+        "Asynchronous Agentic Poisoning",
+        "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
       ],
       "seed": false
     },
     {
-      "term": "computer use agent",
+      "term": "computer use",
       "score": 5.52,
       "count": 4,
       "sources": [
@@ -684,16 +587,16 @@
       "seed": false
     },
     {
-      "term": "gaia-benchmark-agent gaia benchmark",
+      "term": "computer use agent",
       "score": 5.52,
       "count": 4,
       "sources": [
         "hf_space"
       ],
       "examples": [
-        "sindhushekar23/Gaia-benchmark-agent",
-        "harasubhojit/gaia-benchmark-agent",
-        "Rogergrosado/GAIA-Benchmark-Agent"
+        "hugging-apps/fara-computer-use-agent",
+        "likhonsheikh/open-computer-use-agent",
+        "smolagents/computer-use-agent"
       ],
       "seed": false
     },
@@ -712,175 +615,77 @@
       "seed": false
     },
     {
-      "term": "hierarchical memory",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-        "Native Scalable Memory Models with Transformers"
-      ],
-      "seed": false
-    },
-    {
-      "term": "visual reasoning",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-        "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
-      ],
-      "seed": false
-    },
-    {
-      "term": "research agents",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "REE: A Scientific Research Entrance Exam for AI Agents",
-        "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents"
-      ],
-      "seed": false
-    },
-    {
-      "term": "multimodal agents",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-        "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
-        "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding"
-      ],
-      "seed": false
-    },
-    {
-      "term": "visual memory",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
-        "Native Scalable Memory Models with Transformers",
-        "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory"
-      ],
-      "seed": false
-    },
-    {
-      "term": "language model llm agents",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-        "Skill-Venus: Towards Agent-Oriented Skill Search",
-        "Vision in the Era of Agents: Toward Recursive Self-Improvement"
-      ],
-      "seed": false
-    },
-    {
-      "term": "model llm agents",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-        "Skill-Venus: Towards Agent-Oriented Skill Search",
-        "Vision in the Era of Agents: Toward Recursive Self-Improvement"
-      ],
-      "seed": false
-    },
-    {
-      "term": "embodied agents",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-        "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-        "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
-      ],
-      "seed": false
-    },
-    {
-      "term": "physical reasoning",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
-        "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-        "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing"
-      ],
-      "seed": false
-    },
-    {
-      "term": "memory management",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-        "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-        "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation"
-      ],
-      "seed": false
-    },
-    {
-      "term": "agent leaderboard",
-      "score": 4.97,
-      "count": 3,
+      "term": "gaia-benchmark-agent gaia benchmark",
+      "score": 5.52,
+      "count": 4,
       "sources": [
         "hf_space"
       ],
       "examples": [
-        "red-hat-emerging-technologies/coding-agent-leaderboard",
-        "libredb/database-agent-leaderboard",
-        "jacksonwangpro1/llm-trading-agent-leaderboard"
+        "sindhushekar23/Gaia-benchmark-agent",
+        "harasubhojit/gaia-benchmark-agent",
+        "Rogergrosado/GAIA-Benchmark-Agent"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agents are increasingly",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Asynchronous Agentic Poisoning",
+        "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications"
+      ],
+      "seed": false
+    },
+    {
+      "term": "existing benchmarks",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+        "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents"
+      ],
+      "seed": false
+    },
+    {
+      "term": "seven benchmarks",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+        "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs"
+      ],
+      "seed": false
+    },
+    {
+      "term": "tool calls",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+        "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement"
       ],
       "seed": false
     },
     {
       "term": "gaia benchmark agent",
-      "score": 4.97,
-      "count": 3,
-      "sources": [
-        "hf_space"
-      ],
-      "examples": [
-        "harasubhojit/gaia-benchmark-agent",
-        "Rogergrosado/GAIA-Benchmark-Agent",
-        "AlwinXavier19/gaia-benchmark-agent"
-      ],
-      "seed": false
-    },
-    {
-      "term": "benchmark agent",
       "score": 4.97,
       "count": 3,
       "sources": [
@@ -908,119 +713,302 @@
       "seed": false
     },
     {
-      "term": "agents are increasingly",
-      "score": 4.25,
-      "count": 2,
+      "term": "benchmark agent",
+      "score": 4.97,
+      "count": 3,
       "sources": [
-        "hf_daily_papers"
+        "hf_space"
       ],
       "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "GameSWE: Evaluating Coding Agents in Live Game Runtimes"
+        "harasubhojit/gaia-benchmark-agent",
+        "Rogergrosado/GAIA-Benchmark-Agent",
+        "AlwinXavier19/gaia-benchmark-agent"
       ],
       "seed": false
     },
     {
-      "term": "long-horizon workflows",
+      "term": "whether agents",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding"
+        "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"
       ],
       "seed": false
     },
     {
-      "term": "agents across",
+      "term": "agent benchmarks",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "Vision in the Era of Agents: Toward Recursive Self-Improvement"
+        "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents"
       ],
       "seed": false
     },
     {
-      "term": "uses hierarchical memory",
+      "term": "frontier agents",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation"
+        "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "Inverse VFX: Recovering Executable Effect Trees from Text and Video"
       ],
       "seed": false
     },
     {
-      "term": "existing agentic",
+      "term": "agent orchestration",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "Mining and Simulating Engineer Workflows for Agentic CAD Modeling"
+        "CodeV: Taming Video Generation via Agentic Coding",
+        "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"
       ],
       "seed": false
     },
     {
-      "term": "deep research agents",
+      "term": "video agents",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents"
+        "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+        "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"
       ],
       "seed": false
     },
     {
-      "term": "evaluation target.",
+      "term": "interactive benchmark",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities"
+        "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "OpticsLab: Can LLM Agents Run Laboratory Experiments?"
       ],
       "seed": false
     },
     {
-      "term": "deep research",
+      "term": "first benchmark",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents"
+        "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "Can Coding Agents Build Search Engines?"
       ],
       "seed": false
     },
     {
-      "term": "allowing the agent",
+      "term": "agent first",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-        "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent"
+        "Robots Should Not Start Over",
+        "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds"
+      ],
+      "seed": false
+    },
+    {
+      "term": "evaluations in simulation",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Robots Should Not Start Over",
+        "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos"
+      ],
+      "seed": false
+    },
+    {
+      "term": "evaluations show",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Robots Should Not Start Over",
+        "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+      ],
+      "seed": false
+    },
+    {
+      "term": "whether an agent",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+      ],
+      "seed": false
+    },
+    {
+      "term": "benchmark that measures",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On"
+      ],
+      "seed": false
+    },
+    {
+      "term": "llm agent",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+        "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
+      ],
+      "seed": false
+    },
+    {
+      "term": "mobile manipulation",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "MobileRUA: An Agent Framework for Household Mobile Manipulation"
+      ],
+      "seed": false
+    },
+    {
+      "term": "embodied agents",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+        "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents"
+      ],
+      "seed": false
+    },
+    {
+      "term": "tool use",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+        "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents"
+      ],
+      "seed": false
+    },
+    {
+      "term": "evaluations largely",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images"
+      ],
+      "seed": false
+    },
+    {
+      "term": "existing evaluations",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images"
+      ],
+      "seed": false
+    },
+    {
+      "term": "existing evaluations largely",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images"
+      ],
+      "seed": false
+    },
+    {
+      "term": "public benchmarks",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+        "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agent framework",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+        "MobileRUA: An Agent Framework for Household Mobile Manipulation"
+      ],
+      "seed": false
+    },
+    {
+      "term": "benchmarks focus",
+      "score": 4.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ClickWise: From Target Presence to Actionability in GUI Grounding",
+        "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?"
       ],
       "seed": false
     }
