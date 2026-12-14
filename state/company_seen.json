@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-11-30",
-    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-11-30",
     "https://agent.minimax.io/": "2026-12-01",
     "https://mistral.ai/news/legacy-code-modernization/": "2026-12-01",
     "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production": "2026-12-01",
@@ -75,6 +73,8 @@
     "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5?view_from=homepage_tab": "2026-12-13",
     "https://www.minimax.io/news/minimax-speech-28": "2026-12-13",
     "https://developer.meta.com/ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_AI-developers_07242026&utm_content=nav_AI-developers": "2026-12-13",
-    "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-12-13"
+    "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-12-13",
+    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-14",
+    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14"
   }
 }
