@@ -64,6 +64,54 @@
       "status": "pending",
       "history": [],
       "source_kind": "official_github_release"
+    },
+    "bn-8a866a0f8b02": {
+      "id": "bn-8a866a0f8b02",
+      "title": "langchain-ai/langchain: langchain==1.7.0",
+      "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
+    },
+    "bn-6862f40837bf": {
+      "id": "bn-6862f40837bf",
+      "title": "langchain-ai/langchain: langchain-core==1.9.5",
+      "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
+    },
+    "bn-806c443c291f": {
+      "id": "bn-806c443c291f",
+      "title": "langchain-ai/deepagents: deepagents==0.7.53",
+      "source_url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.53",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
     }
   }
 }
