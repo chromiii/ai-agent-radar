@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://agent.minimax.io/": "2026-12-01",
-    "https://mistral.ai/news/legacy-code-modernization/": "2026-12-01",
-    "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production": "2026-12-01",
-    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-01",
-    "https://www.minimax.io/blog/minimax-m31f": "2026-12-01",
-    "https://www.minimax.io/models/text/m3": "2026-12-01",
-    "https://www.minimax.io/blog": "2026-12-01",
     "https://www.anthropic.com/claude-haiku-5-5": "2026-12-02",
     "https://www.anthropic.com/claude-opus-5-5": "2026-12-02",
     "https://mistral.ai/news/voxtral-3/": "2026-12-02",
@@ -75,6 +68,14 @@
     "https://developer.meta.com/ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_AI-developers_07242026&utm_content=nav_AI-developers": "2026-12-13",
     "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-12-13",
     "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-14",
-    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14"
+    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14",
+    "https://api-docs.deepseek.com/news/news261214/": "2026-12-15",
+    "https://agent.minimax.io/": "2026-12-15",
+    "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production": "2026-12-15",
+    "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control": "2026-12-15",
+    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-15",
+    "https://www.minimax.io/blog/minimax-m31f": "2026-12-15",
+    "https://www.minimax.io/models/text/m3": "2026-12-15",
+    "https://www.minimax.io/blog": "2026-12-15"
   }
 }
