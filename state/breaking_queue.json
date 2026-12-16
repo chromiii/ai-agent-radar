@@ -112,6 +112,22 @@
       "status": "pending",
       "history": [],
       "source_kind": "official_github_release"
+    },
+    "bn-8eddf7d72cac": {
+      "id": "bn-8eddf7d72cac",
+      "title": "langchain-ai/langgraph: langgraph-cli==0.5.2",
+      "source_url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "report_paths": [],
+      "impact_categories": [
+        "breaking_change"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
     }
   }
 }
