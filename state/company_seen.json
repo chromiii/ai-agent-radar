@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://api-docs.deepseek.com/guides/build_a_chatbot/": "2026-12-08",
-    "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-12-08",
-    "https://api-docs.deepseek.com/api/create-chat-completion/": "2026-12-08",
-    "https://api-docs.deepseek.com/updates/": "2026-12-08",
-    "https://azure.microsoft.com/en-us/solutions/ai/": "2026-12-08",
-    "https://cursor.com/dashboard/cloud-agents": "2026-12-08",
-    "http://manus.im/blog/introducing-manus-2-0": "2026-12-08",
-    "https://www.anthropic.com/claude-fable-and-mythos-5-2": "2026-12-08",
-    "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5": "2026-12-08",
-    "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": "2026-12-08",
     "https://www.zhipuai.cn/zh/research/164": "2026-12-09",
     "https://manus.im/features": "2026-12-09",
     "https://www.minimax.io/blog/minimax-h3-image": "2026-12-09",
@@ -77,6 +67,13 @@
     "https://autoglm.zhipuai.cn": "2026-12-19",
     "https://zcode.z.ai/cn": "2026-12-19",
     "https://bigmodel.cn": "2026-12-19",
-    "https://www.minimax.io/blog/minimax-h3": "2026-12-19"
+    "https://www.minimax.io/blog/minimax-h3": "2026-12-19",
+    "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-12-22",
+    "https://api-docs.deepseek.com/api/create-chat-completion/": "2026-12-22",
+    "https://api-docs.deepseek.com/updates/": "2026-12-22",
+    "https://azure.microsoft.com/en-us/solutions/ai/": "2026-12-22",
+    "https://cursor.com/dashboard/cloud-agents": "2026-12-22",
+    "http://manus.im/blog/introducing-manus-2-0": "2026-12-22",
+    "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5": "2026-12-22"
   }
 }
