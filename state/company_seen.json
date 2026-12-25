@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://qwenlm.github.io/blog/page/2/": "2026-12-12",
-    "https://www.kimi.com/en/blog/kimi-k3-1-pro": "2026-12-12",
-    "https://manus.im/features/webapp": "2026-12-12",
-    "https://manus.im/features/wide-research": "2026-12-12",
-    "https://manus.im/models": "2026-12-12",
-    "https://manus.im/compare/vs-chatgpt": "2026-12-12",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/": "2026-12-12",
-    "https://www.microsoft.com/en-us/ai/financial-services/capital-markets": "2026-12-12",
-    "https://www.microsoft.com/en-us/microsoft-agent-365": "2026-12-12",
-    "https://github.blog/developer-skills/": "2026-12-12",
     "https://cursor.com/docs/cloud-agent": "2026-12-13",
     "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production?view_from=homepage_tab": "2026-12-13",
     "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5?view_from=homepage_tab": "2026-12-13",
@@ -74,6 +64,17 @@
     "https://www.kimi.com/en/blog/perception-bench": "2026-12-24",
     "https://www.kimi.com/business": "2026-12-24",
     "https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents": "2026-12-24",
-    "https://mistral.ai/news/mistral-large-4-oss/": "2026-12-25"
+    "https://mistral.ai/news/mistral-large-4-oss/": "2026-12-25",
+    "https://api-docs.deepseek.com/guides/search": "2026-12-26",
+    "https://qwenlm.github.io/blog/page/2/": "2026-12-26",
+    "https://www.kimi.com/en/blog/kimi-k3-1-pro": "2026-12-26",
+    "https://manus.im/features/webapp": "2026-12-26",
+    "https://manus.im/features/wide-research": "2026-12-26",
+    "https://manus.im/models": "2026-12-26",
+    "https://manus.im/compare/vs-chatgpt": "2026-12-26",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/": "2026-12-26",
+    "https://www.microsoft.com/en-us/ai/financial-services/capital-markets": "2026-12-26",
+    "https://www.microsoft.com/en-us/microsoft-agent-365": "2026-12-26",
+    "https://github.blog/developer-skills/": "2026-12-26"
   }
 }
