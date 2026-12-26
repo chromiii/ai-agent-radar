@@ -1,264 +1,253 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-26",
   "range": {
-    "start": "2026-12-13",
-    "end": "2026-12-19"
+    "start": "2026-12-20",
+    "end": "2026-12-26"
   },
   "curated_by": "deepseek-v4-flash",
   "tier1": [
     "coding agent",
-    "coding agents",
-    "robot-use agents",
-    "computer use",
     "computer-use agent",
     "agent harness",
-    "gaia",
-    "gaia benchmark"
+    "terminal-bench",
+    "robot-use agents",
+    "long-horizon task"
   ],
   "tier2": [
-    "self-improving agent",
-    "research agent",
-    "autonomous research",
-    "agent memory",
-    "long-horizon task",
+    "personal ai assistant",
+    "multi-agent orchestration",
+    "desktop agent",
+    "osworld",
+    "webarena",
+    "gaia",
     "swe-bench",
-    "terminal-bench",
-    "workflow automation",
-    "enterprise agent",
-    "personal ai assistant"
+    "reflection",
+    "research agent",
+    "human intervention"
   ],
   "downrank": [
     "planning",
-    "reflection",
-    "human intervention",
     "ai agents",
+    "ai agent",
     "llm agents",
-    "language model agents",
-    "large language model agents",
-    "model agents"
+    "autonomous agents",
+    "embodied agents",
+    "computer use",
+    "computer-use agents"
   ],
   "noise": [
-    "use agent",
-    "computer use agent",
-    "gaia-benchmark-agent gaia",
-    "gaia-benchmark-agent gaia benchmark",
-    "gaia-benchmark-agent gaia benchmark agent",
-    "gaia benchmark agent",
-    "benchmark agent",
-    "benchmarks spanning",
+    "whether agents",
+    "benchmarks show",
+    "agents must",
+    "agents. we release",
+    "agents maintain",
+    "agents choose",
+    "benchmark for evaluating",
     "existing benchmarks",
-    "benchmarks and applications"
+    "prior benchmarks",
+    "general benchmarks"
   ],
   "curated": {
     "tier1": [
       "coding agent",
-      "coding agents",
-      "robot-use agents",
-      "computer use",
       "computer-use agent",
       "agent harness",
-      "gaia",
-      "gaia benchmark"
+      "terminal-bench",
+      "robot-use agents",
+      "long-horizon task"
     ],
     "tier2": [
-      "self-improving agent",
-      "research agent",
-      "autonomous research",
-      "agent memory",
-      "long-horizon task",
+      "personal ai assistant",
+      "multi-agent orchestration",
+      "desktop agent",
+      "osworld",
+      "webarena",
+      "gaia",
       "swe-bench",
-      "terminal-bench",
-      "workflow automation",
-      "enterprise agent",
-      "personal ai assistant"
+      "reflection",
+      "research agent",
+      "human intervention"
     ],
     "downrank": [
       "planning",
-      "reflection",
-      "human intervention",
       "ai agents",
+      "ai agent",
       "llm agents",
-      "language model agents",
-      "large language model agents",
-      "model agents"
+      "autonomous agents",
+      "embodied agents",
+      "computer use",
+      "computer-use agents"
     ],
     "noise": [
-      "use agent",
-      "computer use agent",
-      "gaia-benchmark-agent gaia",
-      "gaia-benchmark-agent gaia benchmark",
-      "gaia-benchmark-agent gaia benchmark agent",
-      "gaia benchmark agent",
-      "benchmark agent",
-      "benchmarks spanning",
+      "whether agents",
+      "benchmarks show",
+      "agents must",
+      "agents. we release",
+      "agents maintain",
+      "agents choose",
+      "benchmark for evaluating",
       "existing benchmarks",
-      "benchmarks and applications"
+      "prior benchmarks",
+      "general benchmarks"
     ],
     "notes": {
-      "coding agent": "编码代理多来源持续出现，含搜索与机器人场景",
-      "coding agents": "编码代理在搜索、机器人技能迁移等任务中扩展",
-      "robot-use agents": "机器人使用代理本周多篇论文集中出现",
-      "computer use": "真实界面操作方向持续升温",
-      "computer-use agent": "计算机操作代理与机器人使用代理相邻",
-      "agent harness": "代理执行框架与自改进 harness 受关注",
-      "gaia": "GAIA 基准在 Space 中反复出现",
-      "gaia benchmark": "GAIA 基准相关条目较多",
-      "self-improving agent": "自改进与递归自改进评测开始出现",
-      "research agent": "自主研究代理与评测框架出现",
-      "autonomous research": "自主研究能力评测成为新方向",
-      "agent memory": "代理记忆仍是相关观察项",
-      "long-horizon task": "长程任务执行与评测受关注",
-      "swe-bench": "软件工程基准仍被引用",
-      "terminal-bench": "终端任务基准出现但证据较少",
-      "workflow automation": "工作流自动化相关但证据单一",
-      "enterprise agent": "企业代理相关但证据单一",
-      "personal ai assistant": "个人助手相关但证据单一",
+      "coding agent": "编码代理持续多来源出现，工程实践信号强",
+      "computer-use agent": "真实界面操作代理本周多来源升温",
+      "agent harness": "代理执行框架与安全正确性受关注",
+      "terminal-bench": "终端代理任务构造与评测出现新工作",
+      "robot-use agents": "机器人使用代理多篇新工作集中出现",
+      "long-horizon task": "长时程任务规划与协作评测升温",
+      "personal ai assistant": "本地隐私个人助理出现单篇系统工作",
+      "multi-agent orchestration": "多代理编排仍属早期观察",
+      "desktop agent": "桌面代理单篇证据，需继续观察",
+      "osworld": "桌面环境基准单篇出现",
+      "webarena": "网页代理基准单篇出现",
+      "gaia": "通用代理基准在空间侧反复出现",
+      "swe-bench": "软件工程基准空间侧出现",
+      "reflection": "反思机制相关但证据较窄",
+      "research agent": "研究代理单篇证据",
+      "human intervention": "人机干预相关但证据较窄",
       "planning": "相关但过泛，需结合上下文",
-      "reflection": "相关但过泛，需结合上下文",
-      "human intervention": "相关但过泛，需结合上下文",
-      "ai agents": "过于宽泛，易过度排序",
-      "llm agents": "过于宽泛，易过度排序",
-      "language model agents": "过于宽泛，易过度排序",
-      "large language model agents": "过于宽泛，易过度排序",
-      "model agents": "过于宽泛，易过度排序",
-      "use agent": "通用片段，易误匹配",
-      "computer use agent": "与 computer-use agent 重复的片段",
-      "gaia-benchmark-agent gaia": "Space 名称片段",
-      "gaia-benchmark-agent gaia benchmark": "Space 名称片段",
-      "gaia-benchmark-agent gaia benchmark agent": "Space 名称片段",
-      "gaia benchmark agent": "Space 名称片段",
-      "benchmark agent": "通用片段",
-      "benchmarks spanning": "论文摘要填充短语",
-      "existing benchmarks": "论文摘要填充短语",
-      "benchmarks and applications": "论文摘要填充短语"
+      "ai agents": "过于宽泛，易抬高低价值条目",
+      "ai agent": "过于宽泛，需具体任务限定",
+      "llm agents": "过于宽泛，需具体能力限定",
+      "autonomous agents": "过于宽泛，需具体场景限定",
+      "embodied agents": "过于宽泛，需具体任务限定",
+      "computer use": "与 computer-use agent 重叠且偏泛",
+      "computer-use agents": "复数变体，易与主词重复",
+      "whether agents": "普通英语短语",
+      "benchmarks show": "普通英语短语",
+      "agents must": "普通英语短语",
+      "agents. we release": "句子片段",
+      "agents maintain": "普通英语短语",
+      "agents choose": "普通英语短语",
+      "benchmark for evaluating": "通用短语",
+      "existing benchmarks": "通用短语",
+      "prior benchmarks": "通用短语",
+      "general benchmarks": "通用短语"
     },
     "learning_cards": [
       {
-        "title": "编码代理的搜索系统开发基准",
-        "why_now": "本周出现 Search-Engine Bench，覆盖搜索管线、模型训练与 RAG 开发等 47 个任务。",
-        "application": "评估编码代理在复杂软件工程任务中的自主开发与优化能力。",
-        "hands_on": "用本地玩具任务清单模拟 3 个搜索管线子任务，记录代理应产出的文件与检查点。",
+        "title": "Agent Harness 的异步安全",
+        "why_now": "本周出现 vHarness，指出工具结果错配与取消后未撤销调用会静默破坏代理推理。",
+        "application": "需要本地文件操作、工具调用与用户取消语义的代理运行时。",
+        "hands_on": "用本地字典模拟两个工具调用与一次用户取消，记录结果错配和未撤销调用各一个案例。",
         "level": "understand_why",
-        "one_liner": "用真实搜索栈任务评估编码代理构建与优化搜索引擎的能力。",
+        "one_liner": "代理执行框架控制模型可见内容与本地动作，其异步安全决定推理与执行是否可靠。",
         "learn": [
-          "基准任务覆盖搜索管线与 RAG",
-          "编码代理的自主开发边界",
-          "真实场景任务评测设计"
+          "异步安全与工具调用生命周期",
+          "工具结果配对与取消撤销",
+          "微内核式隔离与验证"
         ],
         "practice_minutes": 20,
-        "done_when": "保存 3 条任务记录，每条含预期产物与一个验收检查点。",
+        "done_when": "保存两条模拟调用记录，并标出错配结果与取消后仍执行的调用。",
         "source_urls": [
-          "https://huggingface.co/papers/2612.16984"
+          "https://huggingface.co/papers/2612.20556"
         ]
       },
       {
-        "title": "机器人使用代理的实时接口设计",
-        "why_now": "本周 Lento 1.0 讨论实时通用机器人使用代理的动作与反馈层设计。",
-        "application": "需要实时控制且受限于远程 API 或冗长推理的机器人任务。",
-        "hands_on": "用本地字典模拟一个动作接口和反馈接口，手写 3 条动作-反馈记录并标注延迟来源。",
+        "title": "终端代理的任务演化",
+        "why_now": "本周 RTE 工作展示如何从终端代理尝试中识别缺失操作与中间状态，并生成新任务。",
+        "application": "终端代理训练数据扩充与薄弱技能定向补强。",
+        "hands_on": "用三条模拟终端尝试记录，手工标出缺失操作并设计一个嫁接式新任务。",
         "level": "build",
-        "one_liner": "机器人使用代理通过动作与反馈接口把视觉语言模型连接到机器人硬件。",
+        "one_liner": "利用代理在已有任务上的失败信号，递归构造更有针对性的终端训练任务。",
         "learn": [
-          "动作与反馈接口分层",
-          "实时控制延迟来源",
-          "最小完备接口约束"
+          "失败信号到任务需求的映射",
+          "技能嫁接与任务起点设计",
+          "任务难度递进"
         ],
         "practice_minutes": 20,
-        "done_when": "保存 3 条模拟动作-反馈记录，并标注至少一个延迟来源。",
+        "done_when": "提交三条尝试的缺失操作标注和一个新任务描述。",
         "source_urls": [
-          "https://huggingface.co/papers/2612.18627"
+          "https://huggingface.co/papers/2612.10994"
         ]
       },
       {
-        "title": "搜索代理的 harness 递归自改进",
-        "why_now": "本周一篇论文提出 Harness RSI，讨论搜索代理在验证、归因与编辑上的挑战。",
-        "application": "开放网络搜索代理的失败归因与执行框架迭代。",
-        "hands_on": "用 3 条玩具搜索轨迹模拟验证与归因，标出一次静默检索失败和一次噪声评分。",
+        "title": "机器人使用代理的后训练",
+        "why_now": "本周 PEAR-Go 指出二值成功奖励无法区分近成功失败和推理长度，提出高效后训练方法。",
+        "application": "机器人多轮控制策略训练与奖励设计。",
+        "hands_on": "用四条模拟成功/失败轨迹，按近成功与推理长度分组并写出奖励改进点。",
+        "level": "know",
+        "one_liner": "机器人使用代理用通用推理模型控制机器人，后训练需区分近成功失败与推理长度。",
+        "learn": [
+          "二值奖励的局限",
+          "近成功失败与推理长度区分",
+          "高效后训练目标"
+        ],
+        "practice_minutes": 15,
+        "done_when": "完成四条轨迹分组并列出两条奖励改进点。",
+        "source_urls": [
+          "https://huggingface.co/papers/2612.29072"
+        ]
+      },
+      {
+        "title": "长时程人机协作评测",
+        "why_now": "本周 COOK-E 指出既有基准多在无人或脚本伙伴环境中评估，忽略推理延迟。",
+        "application": "人机协作机器人任务与长时程厨房场景评测。",
+        "hands_on": "用一张模拟协作任务表，补写操作、规划、沟通、延迟四项指标及一个脚本伙伴缺陷。",
         "level": "understand_why",
-        "one_liner": "在模型权重不变时，通过改进代理执行框架来提升开放网络搜索能力。",
+        "one_liner": "长时程任务需联合评估操作、规划、沟通与延迟，而非只看无人的脚本化环境。",
         "learn": [
-          "harness 与模型权重的分工",
-          "检索失败与噪声评分的验证",
-          "长轨迹中的失败归因"
+          "操作与规划联合评估",
+          "沟通与推理延迟纳入指标",
+          "脚本伙伴与真实人类差异"
         ],
-        "practice_minutes": 20,
-        "done_when": "保存 3 条轨迹标注，至少包含一次检索失败和一次噪声评分。",
+        "practice_minutes": 15,
+        "done_when": "提交四项指标与一个脚本伙伴缺陷说明。",
         "source_urls": [
-          "https://huggingface.co/papers/2612.15230"
+          "https://huggingface.co/papers/2612.27404"
         ]
       },
       {
-        "title": "递归自改进评测框架",
-        "why_now": "本周 RSI-Compass 指出既有评测在自主研究与递归自改进上存在盲区。",
-        "application": "为自主研究代理设计可复现的能力评估维度。",
-        "hands_on": "用一张本地表格列出 3 个评测维度，并为每个维度写一条可观察的通过条件。",
+        "title": "消费设备本地个人助理推理",
+        "why_now": "本周 ESPA 提出在笔记本和手机上以分块与内存层级协同优化运行万亿参数模型。",
+        "application": "隐私敏感的个人助理本地推理。",
+        "hands_on": "用模拟内存层级表，把一个小模型权重分到三层并记录一次分块输入流程。",
         "level": "know",
-        "one_liner": "用可扩展框架评估自主研究、自改进与递归自改进能力。",
+        "one_liner": "通过分块输入与跨内存层级分布权重，在消费设备上提升本地大模型推理容量。",
         "learn": [
-          "自改进与递归自改进的区别",
-          "自主研究评测维度",
-          "评测盲区识别"
+          "输入分块与权重分布",
+          "内存层级协同优化",
+          "本地推理容量边界"
         ],
         "practice_minutes": 15,
-        "done_when": "保存含 3 个维度及对应通过条件的表格。",
+        "done_when": "提交三层权重分布表与一次分块输入记录。",
         "source_urls": [
-          "https://huggingface.co/papers/2612.18769"
-        ]
-      },
-      {
-        "title": "自主研究代理的物理基准",
-        "why_now": "本周 OpenPhysics-Bench 包含 50 个物理研究任务，其中 41 个为开放问题。",
-        "application": "评估自主研究代理在答案未知问题上的可验证进展。",
-        "hands_on": "用 2 个玩具研究任务模拟参考结果与验证器，写出各自的通过条件。",
-        "level": "know",
-        "one_liner": "用程序化验证器衡量自主代理在开放物理研究问题上的进展。",
-        "learn": [
-          "开放问题的参考结果设定",
-          "程序化验证器的作用",
-          "研究进展的可验证度量"
-        ],
-        "practice_minutes": 15,
-        "done_when": "保存 2 个玩具任务的参考结果与通过条件。",
-        "source_urls": [
-          "https://huggingface.co/papers/2612.18501"
+          "https://huggingface.co/papers/2612.29160"
         ]
       }
     ],
     "topic_graph": [
       {
-        "term": "coding agent",
-        "label": "编码代理",
+        "term": "agent harness",
+        "label": "代理执行框架",
         "children": [
           {
-            "label": "搜索引擎开发基准",
+            "label": "异步安全形式化验证",
             "sources": [
               {
-                "title": "Can Coding Agents Build Search Engines?",
-                "url": "https://huggingface.co/papers/2612.16984",
-                "published": "2026-12-13",
-                "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine "
+                "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+                "url": "https://huggingface.co/papers/2612.20556",
+                "published": "2026-12-21",
+                "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without "
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "term": "terminal-bench",
+        "label": "终端代理评测",
+        "children": [
           {
-            "label": "机器人技能迁移",
+            "label": "递归任务演化与技能嫁接",
             "sources": [
               {
-                "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-                "url": "https://huggingface.co/papers/2612.17072",
-                "published": "2026-12-14",
-                "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investig"
-              }
-            ]
-          },
-          {
-            "label": "视频运动编辑",
-            "sources": [
-              {
-                "title": "Agentic Video Motion Editing with Point Tracks",
-                "url": "https://huggingface.co/papers/2612.17336",
-                "published": "2026-12-13",
-                "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet "
+                "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+                "url": "https://huggingface.co/papers/2612.10994",
+                "published": "2026-12-21",
+                "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal op"
               }
             ]
           }
@@ -269,108 +258,69 @@
         "label": "机器人使用代理",
         "children": [
           {
-            "label": "实时开放世界执行",
+            "label": "PEAR-Go 高效后训练",
             "sources": [
               {
-                "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-                "url": "https://huggingface.co/papers/2612.17172",
-                "published": "2026-12-13",
-                "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it co"
+                "title": "PEAR-Go: Learning to Use Robots Efficiently",
+                "url": "https://huggingface.co/papers/2612.29072",
+                "published": "2026-12-20",
+                "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that "
               }
             ]
           },
           {
-            "label": "家庭移动操作",
+            "label": "Native-RUA 多轮控制",
             "sources": [
               {
-                "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-                "url": "https://huggingface.co/papers/2612.14377",
-                "published": "2026-12-13",
-                "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow infere"
-              }
-            ]
-          },
-          {
-            "label": "最小完备接口",
-            "sources": [
-              {
-                "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-                "url": "https://huggingface.co/papers/2612.18627",
-                "published": "2026-12-14",
-                "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. "
-              }
-            ]
-          },
-          {
-            "label": "递归自改进 harness",
-            "sources": [
-              {
-                "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-                "url": "https://huggingface.co/papers/2612.13193",
-                "published": "2026-12-14",
-                "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library acr"
+                "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+                "url": "https://huggingface.co/papers/2612.28879",
+                "published": "2026-12-21",
+                "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language mo"
               }
             ]
           }
         ]
       },
       {
-        "term": "agent harness",
-        "label": "代理执行框架",
+        "term": "long-horizon task",
+        "label": "长时程任务",
         "children": [
           {
-            "label": "搜索代理 harness 自改进",
+            "label": "人机协作厨房任务",
             "sources": [
               {
-                "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-                "url": "https://huggingface.co/papers/2612.15230",
-                "published": "2026-12-13",
-                "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, a"
+                "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+                "url": "https://huggingface.co/papers/2612.27404",
+                "published": "2026-12-20",
+                "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabili"
               }
             ]
           },
           {
-            "label": "机器人 harness 预训练与整合",
+            "label": "具身导航子任务",
             "sources": [
               {
-                "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-                "url": "https://huggingface.co/papers/2612.13193",
-                "published": "2026-12-14",
-                "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library acr"
+                "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+                "url": "https://huggingface.co/papers/2612.30215",
+                "published": "2026-12-21",
+                "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to compl"
               }
             ]
           }
         ]
       },
       {
-        "term": "self-improving agent",
-        "label": "自改进代理",
+        "term": "personal ai assistant",
+        "label": "个人 AI 助理",
         "children": [
           {
-            "label": "递归自改进评测框架",
+            "label": "消费设备本地万亿模型推理",
             "sources": [
               {
-                "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-                "url": "https://huggingface.co/papers/2612.18769",
-                "published": "2026-12-14",
-                "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "term": "research agent",
-        "label": "研究代理",
-        "children": [
-          {
-            "label": "物理开放问题评测",
-            "sources": [
-              {
-                "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-                "url": "https://huggingface.co/papers/2612.18501",
-                "published": "2026-12-15",
-                "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven su"
+                "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+                "url": "https://huggingface.co/papers/2612.29160",
+                "published": "2026-12-20",
+                "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substan"
               }
             ]
           }
@@ -378,24 +328,38 @@
       }
     ],
     "model_usage": {
-      "prompt_tokens": 6953,
-      "completion_tokens": 2322,
-      "total_tokens": 9275
+      "prompt_tokens": 6960,
+      "completion_tokens": 2135,
+      "total_tokens": 9095
     }
   },
   "candidate_terms": [
     {
       "term": "coding agent",
-      "score": 13.23,
-      "count": 17,
+      "score": 12.77,
+      "count": 14,
       "sources": [
         "hf_daily_papers",
         "hf_space"
       ],
       "examples": [
-        "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-        "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "Can Coding Agents Build Search Engines?"
+        "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+        "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+        "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents"
+      ],
+      "seed": true
+    },
+    {
+      "term": "planning",
+      "score": 10.71,
+      "count": 11,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
       ],
       "seed": true
     },
@@ -414,29 +378,57 @@
       "seed": true
     },
     {
-      "term": "planning",
-      "score": 9.7,
-      "count": 7,
+      "term": "computer-use agent",
+      "score": 10.02,
+      "count": 4,
       "sources": [
-        "hf_daily_papers"
+        "hf_daily_papers",
+        "hf_space"
       ],
       "examples": [
-        "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-        "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-        "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?"
+        "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+        "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence"
       ],
       "seed": true
     },
     {
       "term": "long-horizon task",
+      "score": 7.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+        "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
+      ],
+      "seed": true
+    },
+    {
+      "term": "terminal-bench",
       "score": 7.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-        "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
+        "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+        "Self-Managing Agent Teams Achieve Collective Intelligence"
+      ],
+      "seed": true
+    },
+    {
+      "term": "reflection",
+      "score": 7.25,
+      "count": 2,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
       ],
       "seed": true
     },
@@ -454,90 +446,6 @@
       "seed": true
     },
     {
-      "term": "self-improving agent",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement"
-      ],
-      "seed": true
-    },
-    {
-      "term": "terminal-bench",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
-      ],
-      "seed": true
-    },
-    {
-      "term": "research agent",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "PreMortem: Predicting the Payoff of Agentic Code Changes"
-      ],
-      "seed": true
-    },
-    {
-      "term": "reflection",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"
-      ],
-      "seed": true
-    },
-    {
-      "term": "human intervention",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation"
-      ],
-      "seed": true
-    },
-    {
-      "term": "workflow automation",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
-      ],
-      "seed": true
-    },
-    {
-      "term": "enterprise agent",
-      "score": 6.23,
-      "count": 1,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
-      ],
-      "seed": true
-    },
-    {
       "term": "personal ai assistant",
       "score": 6.23,
       "count": 1,
@@ -550,31 +458,94 @@
       "seed": true
     },
     {
-      "term": "agent memory",
+      "term": "research agent",
       "score": 6.23,
       "count": 1,
       "sources": [
-        "hf_space"
+        "hf_daily_papers"
       ],
       "examples": [
-        "agent-memory-leaderboard/leaderboard"
+        "Ichnia: From General to Medical Deep Research"
       ],
       "seed": true
     },
     {
-      "term": "computer-use agent",
+      "term": "multi-agent orchestration",
       "score": 6.23,
       "count": 1,
       "sources": [
-        "hf_space"
+        "hf_daily_papers"
       ],
       "examples": [
-        "Noihat/repro-ppt-eval-a-benchmark-for-computer-use-agents-on-powerpoint-tasks"
+        "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?"
+      ],
+      "seed": true
+    },
+    {
+      "term": "desktop agent",
+      "score": 6.23,
+      "count": 1,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+      ],
+      "seed": true
+    },
+    {
+      "term": "osworld",
+      "score": 6.23,
+      "count": 1,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"
+      ],
+      "seed": true
+    },
+    {
+      "term": "human intervention",
+      "score": 6.23,
+      "count": 1,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+      ],
+      "seed": true
+    },
+    {
+      "term": "webarena",
+      "score": 6.23,
+      "count": 1,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
       ],
       "seed": true
     },
     {
       "term": "ai agents",
+      "score": 8.49,
+      "count": 8,
+      "sources": [
+        "hf_daily_papers",
+        "hf_space"
+      ],
+      "examples": [
+        "FEAL: The First Exam for Agentic Laboratories",
+        "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+        "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+      ],
+      "seed": false
+    },
+    {
+      "term": "computer use",
       "score": 7.86,
       "count": 6,
       "sources": [
@@ -582,23 +553,124 @@
         "hf_space"
       ],
       "examples": [
-        "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-        "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-        "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?"
+        "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "hugging-apps/fara-computer-use-agent"
+      ],
+      "seed": false
+    },
+    {
+      "term": "robot-use agents",
+      "score": 7.26,
+      "count": 9,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "PEAR-Go: Learning to Use Robots Efficiently",
+        "Native-RUA: Learning to Use Robots Beyond Action Policies",
+        "Keep Moving, Robot"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agent harness",
+      "score": 7.02,
+      "count": 4,
+      "sources": [
+        "hf_daily_papers",
+        "hf_space"
+      ],
+      "examples": [
+        "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+        "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "Omni-Agent: Harnessing Agents for Any Modality"
+      ],
+      "seed": false
+    },
+    {
+      "term": "computer-use agents",
+      "score": 7.02,
+      "count": 4,
+      "sources": [
+        "hf_daily_papers",
+        "hf_space"
+      ],
+      "examples": [
+        "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+        "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence"
+      ],
+      "seed": false
+    },
+    {
+      "term": "ai agent",
+      "score": 6.47,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers",
+        "hf_space"
+      ],
+      "examples": [
+        "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "Metamynd-AI/Agent-Governance-Leaderboard",
+        "sindhushekar23/Gaia-benchmark-agent"
+      ],
+      "seed": false
+    },
+    {
+      "term": "llm agents",
+      "score": 6.36,
+      "count": 6,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+        "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout"
       ],
       "seed": false
     },
     {
       "term": "coding agents",
-      "score": 7.71,
-      "count": 11,
+      "score": 6.36,
+      "count": 6,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-        "Can Coding Agents Build Search Engines?",
-        "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+        "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+        "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+        "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agents ruas",
+      "score": 5.98,
+      "count": 5,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "PEAR-Go: Learning to Use Robots Efficiently",
+        "Keep Moving, Robot",
+        "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation"
+      ],
+      "seed": false
+    },
+    {
+      "term": "robot-use agents ruas",
+      "score": 5.98,
+      "count": 5,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "PEAR-Go: Learning to Use Robots Efficiently",
+        "Keep Moving, Robot",
+        "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation"
       ],
       "seed": false
     },
@@ -617,34 +689,6 @@
       "seed": false
     },
     {
-      "term": "agent harness",
-      "score": 5.75,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers",
-        "hf_space"
-      ],
-      "examples": [
-        "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-        "Dpaulin20/agent-harness-leaderboard"
-      ],
-      "seed": false
-    },
-    {
-      "term": "robot-use agents",
-      "score": 5.52,
-      "count": 4,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-        "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-        "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents"
-      ],
-      "seed": false
-    },
-    {
       "term": "existing benchmarks",
       "score": 5.52,
       "count": 4,
@@ -652,28 +696,28 @@
         "hf_daily_papers"
       ],
       "examples": [
-        "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
-        "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-        "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?"
+        "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+        "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agent harnesses",
+      "score": 5.52,
+      "count": 4,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "INTELLECT-4: Technical Report",
+        "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
       ],
       "seed": false
     },
     {
       "term": "use agent",
-      "score": 5.52,
-      "count": 4,
-      "sources": [
-        "hf_space"
-      ],
-      "examples": [
-        "hugging-apps/fara-computer-use-agent",
-        "likhonsheikh/open-computer-use-agent",
-        "smolagents/computer-use-agent"
-      ],
-      "seed": false
-    },
-    {
-      "term": "computer use",
       "score": 5.52,
       "count": 4,
       "sources": [
@@ -701,20 +745,6 @@
       "seed": false
     },
     {
-      "term": "gaia-benchmark-agent gaia",
-      "score": 5.52,
-      "count": 4,
-      "sources": [
-        "hf_space"
-      ],
-      "examples": [
-        "sindhushekar23/Gaia-benchmark-agent",
-        "harasubhojit/gaia-benchmark-agent",
-        "Rogergrosado/GAIA-Benchmark-Agent"
-      ],
-      "seed": false
-    },
-    {
       "term": "gaia-benchmark-agent gaia benchmark",
       "score": 5.52,
       "count": 4,
@@ -729,49 +759,161 @@
       "seed": false
     },
     {
-      "term": "benchmarks spanning",
+      "term": "gaia-benchmark-agent gaia",
+      "score": 5.52,
+      "count": 4,
+      "sources": [
+        "hf_space"
+      ],
+      "examples": [
+        "sindhushekar23/Gaia-benchmark-agent",
+        "harasubhojit/gaia-benchmark-agent",
+        "Rogergrosado/GAIA-Benchmark-Agent"
+      ],
+      "seed": false
+    },
+    {
+      "term": "whether agents",
       "score": 4.97,
       "count": 3,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
-        "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-        "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow"
+        "FEAL: The First Exam for Agentic Laboratories",
+        "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+        "RSIBench: Can AI Agents Improve Their Own Harnesses?"
       ],
       "seed": false
     },
     {
-      "term": "autonomous coding",
+      "term": "embodied agents",
       "score": 4.97,
       "count": 3,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-        "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-        "PreMortem: Predicting the Payoff of Agentic Code Changes"
+        "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+        "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
       ],
       "seed": false
     },
     {
-      "term": "gaia-benchmark-agent gaia benchmark agent",
+      "term": "autonomous agents",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+        "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"
+      ],
+      "seed": false
+    },
+    {
+      "term": "benchmarks show",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+        "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+        "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning"
+      ],
+      "seed": false
+    },
+    {
+      "term": "general benchmarks",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Demystifying Thinking With Images",
+        "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+        "Ichnia: From General to Medical Deep Research"
+      ],
+      "seed": false
+    },
+    {
+      "term": "prior benchmarks",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+        "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agents must",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Ichnia: From General to Medical Deep Research",
+        "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+        "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
+      ],
+      "seed": false
+    },
+    {
+      "term": "speculative decoding",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "Keep Moving, Robot",
+        "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+      ],
+      "seed": false
+    },
+    {
+      "term": "benchmark for evaluating",
+      "score": 4.97,
+      "count": 3,
+      "sources": [
+        "hf_daily_papers"
+      ],
+      "examples": [
+        "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+        "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+        "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space"
+      ],
+      "seed": false
+    },
+    {
+      "term": "agent leaderboard",
       "score": 4.97,
       "count": 3,
       "sources": [
         "hf_space"
       ],
       "examples": [
-        "harasubhojit/gaia-benchmark-agent",
-        "Rogergrosado/GAIA-Benchmark-Agent",
-        "AlwinXavier19/gaia-benchmark-agent"
+        "rafiki-ai-paneotech/african-business-agent-leaderboard",
+        "NeoMemory/memory-agent-leaderboard",
+        "red-hat-emerging-technologies/coding-agent-leaderboard"
       ],
       "seed": false
     },
     {
-      "term": "benchmark agent",
+      "term": "gaia-benchmark-agent gaia benchmark agent",
       "score": 4.97,
       "count": 3,
       "sources": [
@@ -799,249 +941,81 @@
       "seed": false
     },
     {
-      "term": "robot-use agent",
-      "score": 4.25,
-      "count": 2,
+      "term": "benchmark agent",
+      "score": 4.97,
+      "count": 3,
       "sources": [
-        "hf_daily_papers"
+        "hf_space"
       ],
       "examples": [
-        "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-        "MobileRUA: An Agent Framework for Household Mobile Manipulation"
+        "harasubhojit/gaia-benchmark-agent",
+        "Rogergrosado/GAIA-Benchmark-Agent",
+        "AlwinXavier19/gaia-benchmark-agent"
       ],
       "seed": false
     },
     {
-      "term": "simulation benchmarks",
+      "term": "benchmark spanning",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-        "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+        "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "LQ-Molecule: Modeling all-atom biomolecular dynamics"
       ],
       "seed": false
     },
     {
-      "term": "benchmarks and applications",
+      "term": "unified benchmark",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-        "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications"
+        "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?"
       ],
       "seed": false
     },
     {
-      "term": "seven benchmarks",
+      "term": "agents. we release",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs"
+        "FEAL: The First Exam for Agentic Laboratories",
+        "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"
       ],
       "seed": false
     },
     {
-      "term": "reducing tool",
+      "term": "agents maintain",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-        "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction"
+        "FEAL: The First Exam for Agentic Laboratories",
+        "Ichnia: From General to Medical Deep Research"
       ],
       "seed": false
     },
     {
-      "term": "data and evaluation",
+      "term": "agents choose",
       "score": 4.25,
       "count": 2,
       "sources": [
         "hf_daily_papers"
       ],
       "examples": [
-        "Can Coding Agents Build Search Engines?",
-        "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future"
-      ],
-      "seed": false
-    },
-    {
-      "term": "agents build",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Can Coding Agents Build Search Engines?",
-        "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
-      ],
-      "seed": false
-    },
-    {
-      "term": "spatial memory",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-        "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence"
-      ],
-      "seed": false
-    },
-    {
-      "term": "extensive evaluations",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-        "AuraWorld: An Agent Harness for Self-Evolving Code to World"
-      ],
-      "seed": false
-    },
-    {
-      "term": "agents ruas",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-        "PEAR-Go: Learning to Use Robots Efficiently"
-      ],
-      "seed": false
-    },
-    {
-      "term": "robot-use agents ruas",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-        "PEAR-Go: Learning to Use Robots Efficiently"
-      ],
-      "seed": false
-    },
-    {
-      "term": "language model agents",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-        "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
-      ],
-      "seed": false
-    },
-    {
-      "term": "llm agents",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-        "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers"
-      ],
-      "seed": false
-    },
-    {
-      "term": "model agents",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-        "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
-      ],
-      "seed": false
-    },
-    {
-      "term": "large language model agents",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-        "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
-      ],
-      "seed": false
-    },
-    {
-      "term": "frontier agents",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-        "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?"
-      ],
-      "seed": false
-    },
-    {
-      "term": "autonomous research",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-        "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics"
-      ],
-      "seed": false
-    },
-    {
-      "term": "coding tasks",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
-        "Implicit Neural Tokenizers"
-      ],
-      "seed": false
-    },
-    {
-      "term": "memory capacity",
-      "score": 4.25,
-      "count": 2,
-      "sources": [
-        "hf_daily_papers"
-      ],
-      "examples": [
-        "NexTron: Next-Generation Training Engine for Frontier Models",
-        "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+        "FEAL: The First Exam for Agentic Laboratories",
+        "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring"
       ],
       "seed": false
     }
