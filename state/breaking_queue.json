@@ -160,6 +160,22 @@
       "status": "pending",
       "history": [],
       "source_kind": "official_github_release"
+    },
+    "bn-9554c0d13e59": {
+      "id": "bn-9554c0d13e59",
+      "title": "langchain-ai/deepagents: deepagents==0.7.58",
+      "source_url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.58",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "report_paths": [],
+      "impact_categories": [
+        "security"
+      ],
+      "official_source_candidate": true,
+      "severity": "high",
+      "status": "pending",
+      "history": [],
+      "source_kind": "official_github_release"
     }
   }
 }
