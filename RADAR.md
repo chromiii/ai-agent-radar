@@ -2,61 +2,73 @@
 
 [研究日报](inbox/) · [公司日报](company/) · [学习周报](weekly/)
 
-图谱数据日期 **2026-12-26**。每周整理完成后更新。展开主题即可查看小词条和原文。
+图谱数据日期 **2027-01-02**。每周整理完成后更新。展开主题即可查看小词条和原文。
 
 ![Radar 主题和小词条关系图](assets/radar-graph.png)
 
 ## 主题与原文
 
 <details>
-<summary>代理执行框架（1 个小词条）</summary>
+<summary>编码代理（2 个小词条）</summary>
 
-### 异步安全形式化验证
+### 多轮需求变更评测
 
-- [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556) · 发布 2026-12-21 · 收录 2026-12-22
+- [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) · 发布 2026-12-25 · 收录 2026-12-26
 
-</details>
+### 任意模态文件理解
 
-<details>
-<summary>终端代理评测（1 个小词条）</summary>
-
-### 递归任务演化与技能嫁接
-
-- [Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents](https://huggingface.co/papers/2612.10994) · 发布 2026-12-21 · 收录 2026-12-26
+- [Omni-Agent: Harnessing Agents for Any Modality](https://huggingface.co/papers/2612.35524) · 发布 2026-12-25 · 收录 2026-12-26
 
 </details>
 
 <details>
-<summary>机器人使用代理（2 个小词条）</summary>
+<summary>代理脚手架（3 个小词条）</summary>
 
-### PEAR-Go 高效后训练
+### 自改进脚手架基准
 
-- [PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072) · 发布 2026-12-18 · 收录 2026-12-19
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) · 发布 2026-12-25 · 收录 2026-12-26
 
-### Native-RUA 多轮控制
+### 递归自改进框架
 
-- [Native-RUA: Learning to Use Robots Beyond Action Policies](https://huggingface.co/papers/2612.28879) · 发布 2026-12-21 · 收录 2026-12-22
+- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://huggingface.co/papers/2612.41368) · 发布 2026-12-25 · 收录 2026-12-26
 
-</details>
+### 多模态代理脚手架
 
-<details>
-<summary>长时程任务（2 个小词条）</summary>
-
-### 人机协作厨房任务
-
-- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://huggingface.co/papers/2612.27404) · 发布 2026-12-18 · 收录 2026-12-19
-
-### 具身导航子任务
-
-- [WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://huggingface.co/papers/2612.30215) · 发布 2026-12-21 · 收录 2026-12-26
+- [Omni-Agent: Harnessing Agents for Any Modality](https://huggingface.co/papers/2612.35524) · 发布 2026-12-25 · 收录 2026-12-26
 
 </details>
 
 <details>
-<summary>个人 AI 助理（1 个小词条）</summary>
+<summary>计算机操作代理（1 个小词条）</summary>
 
-### 消费设备本地万亿模型推理
+### 高帧率流式视觉感知
 
-- [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://huggingface.co/papers/2612.29160) · 发布 2026-12-20 · 收录 2026-12-26
+- [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897) · 发布 2026-12-25 · 收录 2026-12-26
+
+</details>
+
+<details>
+<summary>代理评测（2 个小词条）</summary>
+
+### CAD 专业工作流评测
+
+- [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1) · 发布 2026-12-24 · 收录 2026-12-26 · [其他来源 2](https://huggingface.co/papers/2612.41332)
+
+### 自改进脚手架评测
+
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) · 发布 2026-12-25 · 收录 2026-12-26
+
+</details>
+
+<details>
+<summary>代理记忆（2 个小词条）</summary>
+
+### 跨阶段状态交接
+
+- [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097) · 发布 2026-12-27 · 收录 2027-01-02
+
+### 日常重复经历记忆评测
+
+- [Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences](https://huggingface.co/papers/2612.32646) · 发布 2026-12-28 · 收录 2026-12-29
 
 </details>
